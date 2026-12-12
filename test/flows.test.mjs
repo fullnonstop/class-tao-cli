@@ -1,15 +1,18 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { spawnSync } from 'node:child_process'
+import { execFile, spawnSync } from 'node:child_process'
+import { promisify } from 'node:util'
+const execFileAsync = promisify(execFile)
 import { mkdtempSync, readFileSync, writeFileSync, rmSync, existsSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { createServer } from 'node:http'
 import { PDFDocument } from 'pdf-lib'
 
-function workspace(t) {
+function workspace(t, extraEnv = {}) {
   const tmp = mkdtempSync(join(tmpdir(), 'taotest-'))
   t.after(() => rmSync(tmp, { force: true, recursive: true }))
-  const env = { ...process.env, HOME: tmp, TAO_HOME: join(tmp, '.class-tao') }
+  const env = { ...process.env, HOME: tmp, TAO_HOME: join(tmp, '.class-tao'), TAO_UPDATE_URL: 'off', ...extraEnv }
   function invoke(ok, ...args) {
     const x = spawnSync(process.execPath, ['dist/tao.cjs', ...args, '--json'], { env, encoding: 'utf8' })
     assert.equal(x.status, ok ? 0 : 1, x.stderr + x.stdout.slice(0, 200))
@@ -129,4 +132,40 @@ test('简单进度记录：RISD 多阶段回执与普通项目单步确认', (t)
   assert.equal(app('yale-gd', 'uncertain').stage, '结果待核实')
   assert.equal(app('yale-gd', 'confirm').stage, '已提交')
   assert(existsSync(join(tmp, '.class-tao', 'workspace.db')))
+})
+
+test('轻量更新提醒：发现远端新版时返回提示，离线不阻塞', async (t) => {
+  const server = createServer((req, res) => {
+    res.setHeader('content-type', 'application/json')
+    if (req.url === '/package.json') res.end(JSON.stringify({ version: '0.2.1' }))
+    else if (req.url === '/data/catalog.json') res.end(JSON.stringify({ revision: 9999999999 }))
+    else {
+      res.statusCode = 404
+      res.end('{}')
+    }
+  })
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve))
+  const { port } = server.address()
+  t.after(() => server.close())
+
+  const tmp = mkdtempSync(join(tmpdir(), 'taotest-'))
+  t.after(() => rmSync(tmp, { force: true, recursive: true }))
+  const env = { ...process.env, HOME: tmp, TAO_HOME: join(tmp, '.class-tao'), TAO_UPDATE_URL: `http://127.0.0.1:${port}` }
+  const runAsync = async (...args) => {
+    const { stdout } = await execFileAsync(process.execPath, ['dist/tao.cjs', ...args, '--json'], { env, encoding: 'utf8' })
+    return JSON.parse(stdout)
+  }
+
+  await runAsync('init', '--name', 'U')
+  const doc = await runAsync('doctor')
+  assert.equal(doc.update.available, true)
+  assert.equal(doc.update.remoteVersion, '0.2.1')
+  assert.equal(doc.update.remoteRevision, 9999999999)
+  assert.match(doc.update.hint, /git pull/)
+
+  // Close server to verify 24h cached notice works offline without blocking
+  await new Promise((resolve) => server.close(resolve))
+  const st = await runAsync('status')
+  assert.equal(st.ok, true)
+  assert.equal(st.update.available, true)
 })

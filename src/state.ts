@@ -45,11 +45,13 @@ export function start() {
   const initial = {
     current: '',
     profiles: {} as Record<string, Profile>,
+    updateCheck: null as null | { at: number; remoteVersion?: string; remoteRevision?: number },
   }
   const parsed = row ? JSON.parse(String(row.body)) : initial
   const state: typeof initial = {
     current: typeof parsed.current === 'string' ? parsed.current : '',
     profiles: parsed.profiles && typeof parsed.profiles === 'object' ? parsed.profiles : {},
+    updateCheck: parsed.updateCheck && typeof parsed.updateCheck === 'object' ? parsed.updateCheck : null,
   }
   function save() {
     const body = JSON.stringify(state)

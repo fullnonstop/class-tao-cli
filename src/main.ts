@@ -131,6 +131,51 @@ function schools(s: State, cmd: string, args: string[], mine: boolean) {
   )
 }
 
+const UPDATE_BASE = process.env.TAO_UPDATE_URL ?? 'https://raw.githubusercontent.com/fullnonstop/class-tao-cli/main'
+const UPDATE_TTL_MS = 24 * 3600 * 1000
+
+function isNewerVersion(remote: string | undefined, local: string) {
+  if (!remote) return false
+  const a = remote.split('.').map(Number)
+  const b = local.split('.').map(Number)
+  for (let i = 0; i < Math.max(a.length, b.length); i++) {
+    const diff = (a[i] || 0) - (b[i] || 0)
+    if (diff !== 0) return diff > 0
+  }
+  return false
+}
+
+async function checkUpdate(s: State, force: boolean) {
+  const base = UPDATE_BASE.replace(/\/+$/, '')
+  if (base && base !== 'off' && base !== '0' && (force || !s.updateCheck || Date.now() - s.updateCheck.at >= UPDATE_TTL_MS)) {
+    try {
+      const [pkgRes, catRes] = await Promise.all([
+        fetch(base + '/package.json', { signal: AbortSignal.timeout(2000) }),
+        fetch(base + '/data/catalog.json', { signal: AbortSignal.timeout(2000) }),
+      ])
+      const remoteVersion = pkgRes.ok ? (await pkgRes.json())?.version : undefined
+      const remoteRevision = catRes.ok ? (await catRes.json())?.revision : undefined
+      if (typeof remoteVersion === 'string' || typeof remoteRevision === 'number') {
+        s.updateCheck = { at: Date.now(), remoteVersion, remoteRevision }
+      }
+    } catch {
+      // Offline or timeout: keep silent and never block the CLI.
+      if (!s.updateCheck) s.updateCheck = { at: Date.now() }
+      else s.updateCheck.at = Date.now()
+    }
+  }
+  const c = s.updateCheck
+  const hasNewer =
+    Boolean(c && (isNewerVersion(c.remoteVersion, version) || (typeof c.remoteRevision === 'number' && c.remoteRevision > catalog.revision)))
+  if (!hasNewer || !c) return null
+  return {
+    available: true,
+    remoteVersion: c.remoteVersion || version,
+    remoteRevision: c.remoteRevision || catalog.revision,
+    hint: '发现新版院校数据或工具，可在仓库目录运行 git pull && npm run build 更新',
+  }
+}
+
 async function execute(argv: string[]) {
   const {
     positionals: [cmd, sub, ...args],
@@ -190,6 +235,7 @@ async function execute(argv: string[]) {
     } else if (cmd === 'apply') {
       out = await apply(profile(s), sub, args[0], args[1], v.file || '')
     } else if (cmd === 'doctor') {
+      const update = await checkUpdate(s, true)
       const info = {
         version,
         season: catalog.season,
@@ -197,20 +243,29 @@ async function execute(argv: string[]) {
         projects: catalog.schools.length,
         home: root,
         profile: s.current || null,
+        update,
       }
       out = answer(
         info,
         `Class TAO v${version} · ${catalog.season} · ${info.projects} 个项目 (rev ${info.revision})`,
         `本地目录 ${root} · 当前档案 ${info.profile || '未初始化'}`,
+        update ? update.hint : '当前已是最新版本',
       )
     } else {
       throw new InputError('未知命令，请运行 tao help')
     }
+    const update = cmd === 'context' || cmd === 'status' ? await checkUpdate(s, false) : cmd === 'doctor' ? (out.data as { update: unknown }).update : null
     if (v.profile !== undefined) s.current = original
     save()
     return {
-      result: { ok: true, schema_version: 1, revision: catalog.revision, data: out.data },
-      lines: out.lines,
+      result: {
+        ok: true,
+        schema_version: 1,
+        revision: catalog.revision,
+        ...(update ? { update } : {}),
+        data: out.data,
+      },
+      lines: update && cmd !== 'doctor' ? [(update as { hint: string }).hint, ...out.lines] : out.lines,
     }
   } finally {
     db.close()
