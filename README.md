@@ -9,7 +9,7 @@
 - **学生一句话安装**：把仓库 Git 链接发给自己的 Agent（如 Codex / Antigravity），说「帮我克隆并构建这个 Class TAO CLI，然后用它开始申请」即可。
 - **手动安装**：
   ```bash
-  git clone <仓库 Git 地址> class-tao-cli
+  git clone https://github.com/fullnonstop/class-tao-cli.git class-tao-cli
   cd class-tao-cli
   npm ci && npm run build
   # 可选：全局挂载 tao 命令，或直接运行 node dist/tao.cjs
