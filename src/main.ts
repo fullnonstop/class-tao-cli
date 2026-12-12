@@ -25,16 +25,57 @@ import { tasks, facts } from './tasks'
 import { summary, material, apply } from './work'
 
 const help = `Class TAO  ·  2027 Fall  ·  v${version}
-  tao init [--name 称呼] [--dir 目录] [--pack 选校包]
-  tao status | context | doctor
-  tao school list [关键词] [--mine] | get 项目 | compare 项目... | add 项目... | remove 项目... | import 选校包 | note 项目 [备注]
-  tao profile list | use 称呼 | set 字段 值 | show [字段] | forget 字段
-  tao task list | today | done 项目 事项编号 | reopen 项目 事项编号 | ics [输出文件]
-  tao material list [项目] | check 项目 文件 [--kind 类型] | add 项目 文件 [--kind 类型] | remove 项目 [文件] [--kind 类型]
-  tao apply start 项目 | resume 项目 | uncertain 项目 | confirm 项目 [阶段] [--file 回执]
-  选项：--json 输出结构化结果，--profile 称呼 临时指定本地档案，--version 查看版本。`
 
-const json = process.argv.includes('--json')
+AGENT QUICKSTART:
+  1. 新会话先跑 tao context（非 TTY 自动输出 JSON，跳过 past:true 的过期节点）
+  2. 查校用 tao school list / get，别凭印象编造截止时刻与要求
+  3. 标记 [read] 为只读，[write] 会更新本地 SQLite；可加 <命令> --help 查看子命令详情
+
+Commands:
+  tao init [--name 称呼] [--dir 目录] [--pack 选校包]   [write] 创建或导入本地档案
+  tao context | status | doctor                        [read]  查看全盘上下文、进度或版本
+  tao school list|get|compare|add|remove|import|note   [r/w]   66 项目查询、选校与单校备注
+  tao profile list|use|set|show|forget                 [r/w]   本地档案与背景信息
+  tao task list|today|done|reopen|ics                  [r/w]   待办截止与 .ics 日历导出
+  tao material list|check|add|remove                   [r/w]   本地材料客观检查与登记
+  tao apply start|resume|uncertain|confirm             [r/w]   申请阶段与回执归档
+
+Flags: --json 强制 JSON | --text 强制文本 | --profile 称呼 | --version | --help`
+
+const subHelp: Record<string, string> = {
+  school: `tao school <subcommand>
+  list [关键词] [--mine]     [read]  搜索 66 项目或仅看已选
+  get <项目ID>               [read]  查看完整原文、截止与官网链接
+  compare <ID1> <ID2>...     [read]  横向对比多个项目
+  add <ID...>                [write] 加入个人选校
+  remove <ID...>             [write] 移出个人选校
+  import <选校包.json>        [write] 导入个人选校包
+  note <ID> [备注]           [r/w]   查看、设置或清空("")单校备注`,
+  profile: `tao profile <subcommand>
+  list                       [read]  列出本机所有档案
+  use <称呼>                 [write] 切换当前档案
+  set <字段> <值>            [write] 记录背景(degree/major/language/interest/budget/graduation)
+  show [字段]                [read]  查看已记录的全部或单项背景
+  forget <字段>              [write] 删除指定背景字段`,
+  task: `tao task <subcommand>
+  list | today               [read]  列出全部未完成截止节点
+  done <项目> <事项编号>      [write] 标记事项完成
+  reopen <项目> <事项编号>    [write] 恢复已完成事项
+  ics [输出路径]             [write] 导出标准 .ics 日历文件（含提前 7 天与 2 天提醒）`,
+  material: `tao material <subcommand>
+  list [项目|all]                         [read]  列出已登记材料（含完整 path 与存在状态）
+  check <项目|all> <文件> [--kind 类型]    [read]  本地客观检查扩展名、体积与 PDF 页数
+  add <项目|all> <文件> [--kind 类型]      [write] 客观检查并登记材料引用
+  remove <项目|all> [文件] [--kind 类型]   [write] 移除已登记材料引用
+  类型：portfolio(默认) | cv | statement | transcript | language | other`,
+  apply: `tao apply <subcommand>
+  start <项目>                            [write] 开始记录该项目申请进度
+  resume <项目>                           [read]  查看当前阶段、下一步提示与官方入口
+  uncertain <项目>                        [write] 标记结果待核实（防重复提交）
+  confirm <项目> [阶段] [--file 回执]      [write] 确认完成当前阶段并可选备份回执`,
+}
+
+const json = process.argv.includes('--json') || (!process.stdout.isTTY && !process.argv.includes('--text'))
 process.umask(0o077)
 const emit = (x: unknown) => console.log(JSON.stringify(x))
 
@@ -199,6 +240,7 @@ async function execute(argv: string[]) {
       mine: { type: 'boolean' },
       yes: { type: 'boolean' },
       json: { type: 'boolean' },
+      text: { type: 'boolean' },
       version: { type: 'boolean' },
       help: { type: 'boolean' },
     },
@@ -283,6 +325,10 @@ async function execute(argv: string[]) {
 async function main() {
   const argv = process.argv.slice(2)
   if (argv.includes('--version')) return json ? emit({ ok: true, version }) : console.log(version)
+  if (argv[0] && Object.hasOwn(subHelp, argv[0]) && (argv.includes('--help') || argv[1] === 'help')) {
+    const text = subHelp[argv[0]]
+    return json ? emit({ ok: true, help: text }) : console.log(text)
+  }
   if (!argv.length || argv[0] === 'help' || argv.includes('--help')) {
     return json ? emit({ ok: true, help }) : console.log(help)
   }
@@ -299,7 +345,13 @@ main().catch((err) => {
       : code.startsWith('ERR_PARSE_ARGS_') && err instanceof Error
         ? '参数错误：' + err.message
         : '操作未完成，请检查参数或本地文件路径'
-  if (json) emit({ ok: false, error: message })
-  else console.error(message)
+  const hint =
+    err instanceof InputError && err.hint
+      ? err.hint
+      : code.startsWith('ERR_PARSE_ARGS_')
+        ? '运行 tao --help 或 tao <子命令> --help 查看合法参数'
+        : undefined
+  if (json) emit({ ok: false, error: message, ...(hint ? { hint } : {}) })
+  else console.error(hint ? `${message}\n提示：${hint}` : message)
   process.exitCode = 1
 })

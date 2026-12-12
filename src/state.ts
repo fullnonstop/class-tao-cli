@@ -25,10 +25,16 @@ export type Profile = {
   facts: Record<string, string>
 }
 
-export class InputError extends Error {}
+export class InputError extends Error {
+  hint?: string
+  constructor(message: string, hint?: string) {
+    super(message)
+    if (hint) this.hint = hint
+  }
+}
 
-export function ensure(condition: unknown, message: string): asserts condition {
-  if (!condition) throw new InputError(message)
+export function ensure(condition: unknown, message: string, hint?: string): asserts condition {
+  if (!condition) throw new InputError(message, hint)
 }
 
 export function readJSON(file: string) {
@@ -72,13 +78,13 @@ export type State = ReturnType<typeof start>['state']
 
 export function profile(s: State) {
   const p = s.profiles[s.current]
-  ensure(p, '请先运行 tao init 创建本地档案')
+  ensure(p, '尚未初始化本地档案', '先运行 tao init --name <称呼> [--pack <选校包>]')
   return p
 }
 
 export function school(id: string) {
   const r = catalog.schools.find((x) => x.id === id)
-  ensure(r, '找不到项目，请用 tao school list 搜索项目编号')
+  ensure(r, '找不到该项目：' + id, '运行 tao school list <关键词> 搜索正确项目编号')
   return r
 }
 

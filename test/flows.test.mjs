@@ -25,8 +25,15 @@ function workspace(t, extraEnv = {}) {
 
 test('帮助、版本、66项目查询、选校增删、本地档案隔离与待办', (t) => {
   const { go, fail, tmp } = workspace(t)
-  assert.match(go('help').help, /Class TAO/)
+  assert.match(go('help').help, /AGENT QUICKSTART/)
+  assert.match(go('material', '--help').help, /tao material/)
   assert.ok(go('--version').version)
+  // Verify non-TTY auto-JSON even without passing --json
+  const autoJson = spawnSync(process.execPath, ['dist/tao.cjs', '--version'], {
+    env: { ...process.env, HOME: tmp, TAO_HOME: join(tmp, '.class-tao'), TAO_UPDATE_URL: 'off' },
+    encoding: 'utf8',
+  })
+  assert.equal(JSON.parse(autoJson.stdout).ok, true)
   assert.equal(go('context').data.profile, null)
   assert.equal(go('school', 'list').data.length, 66)
   assert.equal(go('school', 'compare', 'risd-gd', 'csm-gcd').data.length, 2)
@@ -128,8 +135,9 @@ test('简单进度记录：RISD 多阶段回执与普通项目单步确认', (t)
   const f = join(tmp, 'receipt.txt')
   writeFileSync(f, 'simulated-web-application')
 
-  // RISD multi-step flow: confirm before start should guide to apply start
-  assert.match(fail('apply', 'confirm', 'risd-gd', 'application', '--file', f).error, /apply start/)
+  // RISD multi-step flow: confirm before start should guide to apply start via hint
+  const earlyConfirm = fail('apply', 'confirm', 'risd-gd', 'application', '--file', f)
+  assert.match(earlyConfirm.hint || '', /apply start/)
   app('risd-gd', 'start')
   app('risd-gd', 'uncertain')
   assert.equal(app('risd-gd', 'resume').stage, '结果待核实')
@@ -152,7 +160,7 @@ test('简单进度记录：RISD 多阶段回执与普通项目单步确认', (t)
 test('轻量更新提醒：发现远端新版时返回提示，离线及并发只读不阻塞', async (t) => {
   const server = createServer((req, res) => {
     res.setHeader('content-type', 'application/json')
-    if (req.url === '/package.json') res.end(JSON.stringify({ version: '0.2.3' }))
+    if (req.url === '/package.json') res.end(JSON.stringify({ version: '0.2.4' }))
     else if (req.url === '/data/catalog.json') res.end(JSON.stringify({ revision: 9999999999 }))
     else {
       res.statusCode = 404
@@ -178,7 +186,7 @@ test('轻量更新提醒：发现远端新版时返回提示，离线及并发�
   assert.equal(c1.update.available, true)
   const doc = await runAsync('doctor')
   assert.equal(doc.update.available, true)
-  assert.equal(doc.update.remoteVersion, '0.2.3')
+  assert.equal(doc.update.remoteVersion, '0.2.4')
   assert.equal(doc.update.remoteRevision, 9999999999)
   assert.match(doc.update.hint, /git pull/)
 

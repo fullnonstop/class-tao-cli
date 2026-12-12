@@ -124,8 +124,8 @@ async function archiveReceipt(p: Profile, id: string, stage: string, file: strin
 export async function apply(p: Profile, cmd: string, id: string, stage: string, file: string) {
   const r = school(id)
   const x = p.programs[id]
-  ensure(x, '请先用 school add 加入选校')
-  ensure(['start', 'resume', 'confirm', 'uncertain'].includes(cmd), '未知进度操作')
+  ensure(x, '尚未加入该选校', `先运行 tao school add ${id}`)
+  ensure(['start', 'resume', 'confirm', 'uncertain'].includes(cmd), '未知进度操作', '运行 tao apply --help 查看可用操作')
   const flow = rule(id).flow
   if (!flow) {
     if (cmd === 'start' && x.step === '准备中') x.step = '网申进行中'
@@ -152,8 +152,8 @@ export async function apply(p: Profile, cmd: string, id: string, stage: string, 
     x.step = '结果待核实'
   }
   if (cmd === 'confirm') {
-    ensure(x.step !== '准备中', '请先运行 apply start 开始记录进度')
-    ensure(index < flow.length && stage === flow[index].id, '阶段不匹配或已登记，请先 apply resume 查看当前阶段')
+    ensure(x.step !== '准备中', '尚未开始记录该项目进度', `先运行 tao apply start ${id}`)
+    ensure(index < flow.length && stage === flow[index].id, '阶段不匹配或已登记', `运行 tao apply resume ${id} 查看当前阶段`)
     const proof =
       flow[index].proof === 'file'
         ? await archiveReceipt(p, id, stage, file, x.evidence)
