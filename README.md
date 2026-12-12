@@ -15,7 +15,7 @@
   # 可选：全局挂载 tao 命令，或直接运行 node dist/tao.cjs
   npm link
   ```
-- **更新**：在仓库目录执行 `git pull && npm run build`（如依赖变更再跑 `npm ci`）。
+- **更新**：平时使用 `context` / `status` / `doctor` 时会自动检测 GitHub 新版；收到提示后在仓库目录执行 `git pull && npm run build`（如依赖变更再跑 `npm ci`）。维护者仅修改代码或 `skill/` 时，请同步递增 `package.json` 版本号以触发学生端更新提醒。
 
 ## 常用命令
 

@@ -63,7 +63,7 @@ export async function material(p: Profile, cmd: string, id: string, file: string
     if (id && id !== 'all') school(id)
     const items = p.files
       .filter((f) => !id || f.project === id || f.project === 'all')
-      .map((f) => ({ project: f.project, kind: f.kind, name: basename(f.path), exists: existsSync(f.path) }))
+      .map((f) => ({ project: f.project, kind: f.kind, name: basename(f.path), path: f.path, exists: existsSync(f.path) }))
     return {
       data: items,
       lines: items.length
@@ -152,10 +152,8 @@ export async function apply(p: Profile, cmd: string, id: string, stage: string, 
     x.step = '结果待核实'
   }
   if (cmd === 'confirm') {
-    ensure(
-      x.step !== '准备中' && index < flow.length && stage === flow[index].id,
-      '阶段不匹配或已登记，请先 resume',
-    )
+    ensure(x.step !== '准备中', '请先运行 apply start 开始记录进度')
+    ensure(index < flow.length && stage === flow[index].id, '阶段不匹配或已登记，请先 apply resume 查看当前阶段')
     const proof =
       flow[index].proof === 'file'
         ? await archiveReceipt(p, id, stage, file, x.evidence)

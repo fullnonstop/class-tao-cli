@@ -57,6 +57,7 @@ export function exportIcs(p: Profile, outPath?: string) {
   for (const item of items) {
     lines.push('BEGIN:VEVENT')
     lines.push(`UID:${catalog.season}-${item.project}-${item.id}@classtao`)
+    lines.push(`SEQUENCE:${catalog.revision % 2147483647}`)
     lines.push(`DTSTAMP:${stamp}`)
     if (item.date.length === 10) {
       const d = item.date.replace(/-/g, '')
@@ -128,6 +129,9 @@ export function facts(p: Profile, cmd: string, key: string, value: string) {
     ensure(Object.hasOwn(p.facts, key), '尚未记录该字段')
     return { data: { [key]: p.facts[key] }, lines: [key + ' · ' + p.facts[key]] }
   }
-  const fields = Object.keys(p.facts)
-  return { data: { fields }, lines: ['已记录字段 ' + (fields.join('、') || '暂无')] }
+  const entries = Object.entries(p.facts)
+  return {
+    data: { fields: Object.keys(p.facts), facts: p.facts },
+    lines: entries.length ? entries.map(([k, v]) => `${k} · ${v}`) : ['已记录字段 暂无'],
+  }
 }

@@ -39,11 +39,12 @@ export function context(s: State) {
     ...base,
     profile: p.name,
     folder: p.folder,
-    confirmedFields: Object.keys(p.facts),
+    facts: p.facts,
     materials: p.files.map((f) => ({
       project: f.project,
       kind: f.kind,
       name: basename(f.path),
+      path: f.path,
       exists: existsSync(f.path),
     })),
     projects,

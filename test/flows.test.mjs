@@ -39,10 +39,12 @@ test('帮助、版本、66项目查询、选校增删、本地档案隔离与待
   assert.equal(go('init', '--name', 'A', '--pack', pack).data.projects, 2)
   assert.equal(go('school', 'list', '--mine').data.length, 2)
 
-  go('profile', 'set', 'interest', 'Typography')
-  assert.deepEqual(go('profile', 'show').data.fields, ['interest'])
-  assert.equal(go('profile', 'show', 'interest').data.interest, 'Typography')
-  go('profile', 'forget', 'interest')
+  go('profile', 'set', 'major', 'Graphic', 'Design')
+  assert.deepEqual(go('profile', 'show').data.fields, ['major'])
+  assert.equal(go('profile', 'show').data.facts.major, 'Graphic Design')
+  assert.equal(go('context').data.facts.major, 'Graphic Design')
+  assert.equal(go('profile', 'show', 'major').data.major, 'Graphic Design')
+  go('profile', 'forget', 'major')
   assert.deepEqual(go('profile', 'show').data.fields, [])
 
   const n = go('task', 'today').data[0]
@@ -61,6 +63,7 @@ test('帮助、版本、66项目查询、选校增删、本地档案隔离与待
   assert.equal(icsRes.updatedAt, '2026-12-12')
   const icsText = readFileSync(icsOut, 'utf8')
   assert.match(icsText, /BEGIN:VCALENDAR/)
+  assert.match(icsText, /SEQUENCE:\d+/)
   assert.match(icsText, /BEGIN:VALARM/)
   assert.match(icsText, /DTSTART;VALUE=DATE:20270105/)
   go('school', 'note', 'risd-gd', '已约张老师写推荐信')
@@ -105,8 +108,11 @@ test('材料客观检查与登记：CSM 28页超限、原件不改且错误不�
   const listed = go('material', 'list', 'csm-gcd')
   assert.equal(listed.data.length, 1)
   assert.equal(listed.data[0].name, 'PrivateFile.pdf')
+  assert.equal(listed.data[0].path, file)
   assert.equal(listed.data[0].exists, true)
-  const csmCtx = go('context').data.projects.find((p) => p.id === 'csm-gcd')
+  const ctx = go('context').data
+  assert.equal(ctx.materials[0].path, file)
+  const csmCtx = ctx.projects.find((p) => p.id === 'csm-gcd')
   assert.equal(typeof csmCtx.events[0].past, 'boolean')
 
   assert.equal(go('material', 'remove', 'csm-gcd', file).data.removed, 1)
@@ -122,7 +128,8 @@ test('简单进度记录：RISD 多阶段回执与普通项目单步确认', (t)
   const f = join(tmp, 'receipt.txt')
   writeFileSync(f, 'simulated-web-application')
 
-  // RISD multi-step flow
+  // RISD multi-step flow: confirm before start should guide to apply start
+  assert.match(fail('apply', 'confirm', 'risd-gd', 'application', '--file', f).error, /apply start/)
   app('risd-gd', 'start')
   app('risd-gd', 'uncertain')
   assert.equal(app('risd-gd', 'resume').stage, '结果待核实')
@@ -142,10 +149,10 @@ test('简单进度记录：RISD 多阶段回执与普通项目单步确认', (t)
   assert(existsSync(join(tmp, '.class-tao', 'workspace.db')))
 })
 
-test('轻量更新提醒：发现远端新版时返回提示，离线不阻塞', async (t) => {
+test('轻量更新提醒：发现远端新版时返回提示，离线及并发只读不阻塞', async (t) => {
   const server = createServer((req, res) => {
     res.setHeader('content-type', 'application/json')
-    if (req.url === '/package.json') res.end(JSON.stringify({ version: '0.2.1' }))
+    if (req.url === '/package.json') res.end(JSON.stringify({ version: '0.2.2' }))
     else if (req.url === '/data/catalog.json') res.end(JSON.stringify({ revision: 9999999999 }))
     else {
       res.statusCode = 404
@@ -165,9 +172,13 @@ test('轻量更新提醒：发现远端新版时返回提示，离线不阻塞',
   }
 
   await runAsync('init', '--name', 'U')
+  const [c1, s1] = await Promise.all([runAsync('context'), runAsync('status')])
+  assert.equal(c1.ok, true)
+  assert.equal(s1.ok, true)
+  assert.equal(c1.update.available, true)
   const doc = await runAsync('doctor')
   assert.equal(doc.update.available, true)
-  assert.equal(doc.update.remoteVersion, '0.2.1')
+  assert.equal(doc.update.remoteVersion, '0.2.2')
   assert.equal(doc.update.remoteRevision, 9999999999)
   assert.match(doc.update.hint, /git pull/)
 

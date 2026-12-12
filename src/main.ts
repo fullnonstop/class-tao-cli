@@ -146,9 +146,10 @@ function isNewerVersion(remote: string | undefined, local: string) {
   return false
 }
 
-async function checkUpdate(s: State, force: boolean) {
+async function checkUpdate(s: State, persist: boolean) {
   const base = UPDATE_BASE.replace(/\/+$/, '')
-  if (base && base !== 'off' && base !== '0' && (force || !s.updateCheck || Date.now() - s.updateCheck.at >= UPDATE_TTL_MS)) {
+  let latest = s.updateCheck
+  if (base && base !== 'off' && base !== '0' && (persist || !latest || Date.now() - latest.at >= UPDATE_TTL_MS)) {
     try {
       const [pkgRes, catRes] = await Promise.all([
         fetch(base + '/package.json', { signal: AbortSignal.timeout(2000) }),
@@ -157,22 +158,26 @@ async function checkUpdate(s: State, force: boolean) {
       const remoteVersion = pkgRes.ok ? (await pkgRes.json())?.version : undefined
       const remoteRevision = catRes.ok ? (await catRes.json())?.revision : undefined
       if (typeof remoteVersion === 'string' || typeof remoteRevision === 'number') {
-        s.updateCheck = { at: Date.now(), remoteVersion, remoteRevision }
+        latest = { at: Date.now(), remoteVersion, remoteRevision }
+        if (persist) s.updateCheck = latest
       }
     } catch {
-      // Offline or timeout: keep silent and never block the CLI.
-      if (!s.updateCheck) s.updateCheck = { at: Date.now() }
-      else s.updateCheck.at = Date.now()
+      if (persist) {
+        if (!s.updateCheck) s.updateCheck = { at: Date.now() }
+        else s.updateCheck.at = Date.now()
+      }
     }
   }
-  const c = s.updateCheck
-  const hasNewer =
-    Boolean(c && (isNewerVersion(c.remoteVersion, version) || (typeof c.remoteRevision === 'number' && c.remoteRevision > catalog.revision)))
-  if (!hasNewer || !c) return null
+  const hasNewer = Boolean(
+    latest &&
+      (isNewerVersion(latest.remoteVersion, version) ||
+        (typeof latest.remoteRevision === 'number' && latest.remoteRevision > catalog.revision)),
+  )
+  if (!hasNewer || !latest) return null
   return {
     available: true,
-    remoteVersion: c.remoteVersion || version,
-    remoteRevision: c.remoteRevision || catalog.revision,
+    remoteVersion: latest.remoteVersion || version,
+    remoteRevision: latest.remoteRevision || catalog.revision,
     hint: '发现新版院校数据或工具，可在仓库目录运行 git pull && npm run build 更新',
   }
 }
@@ -224,7 +229,7 @@ async function execute(argv: string[]) {
       s.current = args[0]
       out = answer(true, '已切换本地档案：' + args[0])
     } else if (cmd === 'profile') {
-      out = facts(profile(s), sub, args[0], args[1])
+      out = facts(profile(s), sub, args[0], args.slice(1).join(' ').trim())
     } else if (cmd === 'task') {
       out = tasks(profile(s), sub, args[0], args[1])
     } else if (cmd === 'status') {
@@ -287,7 +292,13 @@ async function main() {
 }
 
 main().catch((err) => {
-  const message = err instanceof InputError ? err.message : '操作未完成，请检查参数或本地文件路径'
+  const code = err && typeof err === 'object' && 'code' in err ? String((err as { code?: unknown }).code) : ''
+  const message =
+    err instanceof InputError
+      ? err.message
+      : code.startsWith('ERR_PARSE_ARGS_') && err instanceof Error
+        ? '参数错误：' + err.message
+        : '操作未完成，请检查参数或本地文件路径'
   if (json) emit({ ok: false, error: message })
   else console.error(message)
   process.exitCode = 1
