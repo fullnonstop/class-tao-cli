@@ -1,7 +1,7 @@
 #!/usr/bin/env -S node --no-warnings=ExperimentalWarning
 import { parseArgs } from 'node:util'
 import { join, resolve } from 'node:path'
-import { mkdirSync } from 'node:fs'
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { homedir } from 'node:os'
 import { createInterface } from 'node:readline/promises'
 import { context } from './context'
@@ -103,6 +103,14 @@ async function init(s: State, name: string, folder: string, pack?: string) {
   if (!previous) {
     ensure(!Object.values(s.profiles).some((p) => p.folder === dir), '目录已属于另一个档案')
     for (const f of ['个人资料', '作品集', '文书', '申请']) mkdirSync(join(dir, f), { recursive: true })
+    const infoFile = join(dir, '个人资料', '通用信息.md')
+    if (!existsSync(infoFile)) {
+      writeFileSync(
+        infoFile,
+        '# 个人通用信息\n\n> 存放可跨校复用的基础信息（请勿存放密码或银行卡号）。\n\n## 基本信息\n\n## 教育背景\n\n## 经历与奖项\n\n## 推荐人\n\n## 语言成绩\n',
+        'utf8',
+      )
+    }
     s.profiles[name] = { name, folder: dir, programs: {}, facts: {}, files: [] }
   }
   s.current = name
