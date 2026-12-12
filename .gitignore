@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tgz
+*.key
+
+*.pem
+*.db
+*.receipt
+__pycache__/

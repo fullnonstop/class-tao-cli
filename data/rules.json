@@ -1,0 +1,131 @@
+{
+  "artcenter-gd": {
+    "titles": {
+      "1": "优先申请"
+    }
+  },
+  "nyu-itp": {
+    "titles": {
+      "1": "首轮网申",
+      "3": "追加网申"
+    }
+  },
+  "pratt-cd": {
+    "titles": {
+      "1": "优先申请"
+    }
+  },
+  "csm-gcd": {
+    "titles": {
+      "1": "首轮网申",
+      "2": "首轮作品集",
+      "3": "二轮网申",
+      "4": "二轮作品集"
+    },
+    "spec": {
+      "extensions": [
+        "pdf"
+      ],
+      "maxPages": 25,
+      "maxBytes": 512000000
+    },
+    "required": {
+      "portfolio": "作品集",
+      "statement": "双题短文",
+      "cv": "简历"
+    }
+  },
+  "lcc-vc": {
+    "titles": {
+      "1": "首轮网申",
+      "2": "首轮作品及视频",
+      "3": "二轮网申",
+      "4": "二轮作品及视频"
+    }
+  },
+  "wt": {
+    "titles": {
+      "1": "邮件申请"
+    }
+  },
+  "kabk-nln": {
+    "titles": {
+      "1": "常规申请",
+      "3": "有余位才开放"
+    }
+  },
+  "wdka": {
+    "titles": {
+      "1": "注册",
+      "2": "作品集"
+    }
+  },
+  "antwerp-ba": {
+    "titles": {
+      "1": "注册缴费",
+      "2": "作品集"
+    }
+  },
+  "antwerp-ma": {
+    "titles": {
+      "1": "注册缴费",
+      "2": "作品集"
+    }
+  },
+  "basel-dce": {
+    "titles": {
+      "1": "上传材料"
+    }
+  },
+  "zhdk-vc": {
+    "titles": {
+      "1": "申请并缴费"
+    }
+  },
+  "aalto": {
+    "titles": {
+      "1": "申请表",
+      "2": "全部附件"
+    }
+  },
+  "lacambre": {
+    "titles": {
+      "1": "预注册"
+    }
+  },
+  "yale-gd": {
+    "required": {
+      "portfolio": "作品集",
+      "statement": "英文陈述",
+      "cv": "简历",
+      "transcript": "成绩单"
+    }
+  },
+  "risd-gd": {
+    "required": {
+      "portfolio": "作品集",
+      "statement": "个人陈述",
+      "transcript": "成绩单"
+    },
+    "flow": [
+      {
+        "id": "application",
+        "step": "网申进行中",
+        "next": "核对门户，等待网申回执",
+        "proof": "file"
+      },
+      {
+        "id": "id",
+        "step": "等待申请编号",
+        "next": "已有网申回执，等待学校提供编号",
+        "proof": "confirmation"
+      },
+      {
+        "id": "portfolio",
+        "step": "作品集进行中",
+        "next": "核对作品系统，等待独立回执",
+        "proof": "file"
+      }
+    ]
+  }
+}

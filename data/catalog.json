@@ -1,0 +1,2361 @@
+{
+  "schema": 1,
+  "season": "2027-fall",
+  "revision": 2026121201,
+  "schools": [
+    {
+      "spec": null,
+      "id": "artcenter-gd",
+      "name": "ArtCenter · Graphic Design",
+      "university": "艺术中心设计学院 · Art Center College of Design (ACCD)",
+      "program": "Graphic Design",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.artcenter.edu/admissions/graduate-admissions/program-requirements/requirements-by-major.html",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-15",
+          "title": "优先申请"
+        }
+      ],
+      "notes": "优先申请截止 2027年1月15日。",
+      "details": "【作品集】\n• 6–10 个平面项目，体现图像、字体与版式的组合。\n• 附简述，商业或合作项目标明个人分工。\n• 文档 ≤64 MB、≤75 页，媒体 ≤5 GB；多页 PDF 用常规 Letter 比例，不用超长图。\n• 可附无密码网站、YouTube、Vimeo。\n• 上传后编辑标题和媒介，须标为 final 才会进入审核。\n\n【语言与考试】\n• IELTS Academic 7 / TOEFL 新制 5 / DET 130\n• 已完成英文授课学士学位者可免；本科修过 ESL 或多语者英语课者仍须考试。\n注意 · 只收两年内考试机构直送成绩，不收校内版。\n• TOEFL 代码 4009，可能加试或面试。\n\n【文书与视频】\n• 专业文书 750–1,000 词，写设计经历、软件与字体排版技能、读研动机及职业目标。\n• 另交约 400 词个人经历短文。\n\n【推荐信（至少）】1–3 封\n\n【申请费】US$50\n\n【申请材料与流程】\n• 网申、成绩单、简历（含教育、职业及社区经历）。\n• 非英文成绩单须同时提供原文与正规译件，入学前由院校密封寄送正式件或经安全电子渠道提交。\n• 申请费减免须在付款前联系 gradadmissions@artcenter.edu，付款后不退。",
+      "portfolio": [
+        "6–10 项",
+        "≤75 页",
+        "≤64 MB"
+      ],
+      "language": [
+        "IELTS 7",
+        "DET 130"
+      ],
+      "fees": [
+        "US$50"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "bu-gd",
+      "name": "BU · Graphic Design",
+      "university": "波士顿大学 · Boston University",
+      "program": "Graphic Design",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.bu.edu/cfa/visual-arts/admissions-portfolio-reviews/graduate-admissions/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-15",
+          "title": "申请"
+        }
+      ],
+      "notes": "2027年1月15日前提交申请、作品集和语言成绩。",
+      "details": "【作品集】\n• 15–20 张近期平面或相关作品图，必须体现字体排印、视觉表达与内容兴趣。\n• 随 CFA 网申上传。\n• 教师特别希望看到自发项目，或印刷与数字媒介结合的项目。\n\n【语言与考试】\n• BU 视觉艺术学院专项：IELTS ≥7 / DET ≥115 / TOEFL Essentials ≥9；iBT 官列新制 4.5–5、旧制 90–100 或更高，兼看单项，收 MyBest，代码 3087。\n• 入学前完成英文授课本科可免。\n\n【文书与视频】1 页个人陈述，写读研目的、职业目标及选择 BU 的具体原因。\n\n【推荐信】2 封，教师或专业人士\n\n【申请费】US$95，可申请减免\n\n【申请材料与流程】\n• 本科或同等学历，全套院校成绩单（初审可用非正式版）、CV。\n• IELTS 电子送分选 Boston University Graduate Programs，并向 arts@bu.edu 提供 TRF 号。\n• 国际生可能需 WES 评估。\n• 可能有电话、现场或线上面试。\n• BU 明确平面设计 MFA 非 STEM。\n• 经济困难可向 arts@bu.edu 申请减免码。",
+      "portfolio": [
+        "15–20 张",
+        "重字体排印"
+      ],
+      "language": [
+        "IELTS 7",
+        "DET 115"
+      ],
+      "fees": [
+        "US$95",
+        "可申减免"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "calarts-gd",
+      "name": "CalArts · Graphic Design",
+      "university": "加州艺术学院 · California Institute of the Arts (CALARTS)",
+      "program": "Graphic Design",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://calarts.edu/apply/mfa-graphic-design",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-06T15:59+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "常规申请于北京时间 2027/01/06 15:59 截止（美西 1/5 23:59）。之后仅有余位时受理。",
+      "details": "【作品集】\n• 约 20–30 张独立图片，近三年优先，可含过程稿。\n注意 · 官网直传，不收 PDF、拼版或外链。\n• 作品视频总长 ≤7 分钟，另算自我介绍。\n• 评委不能放大，细节特写须独立占一页，图片铺满；标题、说明写在系统字段，提交后不能调序或改动。\n\n【语言与考试】\n• IELTS 7 / TOEFL 新制 5、旧制 100 / PTE 63 / DET 120\n• 毕业前有至少 3 年英语授课经历可在网申中申请人工豁免，须以清单与邮件为准。\n• 接受 ETS 直送 MyBest。\n\n【文书与视频】\n• 500–1,000 词设计陈述，说明目标、当代设计问题，并反思一个项目的研究和迭代。\n• 另交 30–90 秒自我介绍。\n• 陈述明确为何在 CalArts 读 MFA 及计划创作。\n• 手机即可，直视镜头，不剪辑、不加特效或屏幕叠字，介绍视频可在作品集内上传或直接链接。\n\n【推荐信】\n• 2 封，至少 1 人熟悉设计作品\n• 截止前收到，英文或附认证英译。\n• 每位推荐人只用一种渠道，首选网申提交。\n\n【申请费】US$85 / 项目\n\n【申请材料与流程】\n• 网申、各校非正式成绩单，录取后交正式件。\n• 语言成绩须常规截止前送达。\n• 美国境外本科须逐页正反面扫描成绩单、附英译，另做逐科认证（WES、ECE、IEE 等）；认证未到不影响艺术初审。\n• 录取后中国高校可经学信网（CalArts 原文 CHESICC）直送电子正式成绩单，已选此途径勿重复邮寄。\n• 先送在读正式件；确定入学后补载明授位与毕业日期的最终件。\n• 含学分、评分图例和预计或实际完成日期。\n• 直送不能替代逐科评估。\n• 2 月中旬通知初选，受邀人必须参加 3 月到校面试，仅特殊情形可视频。\n• 往届申请人可申请减费。",
+      "portfolio": [
+        "约 20–30 张",
+        "不收 PDF",
+        "视频合计≤7分"
+      ],
+      "language": [
+        "IELTS 7",
+        "DET 120"
+      ],
+      "fees": [
+        "US$85 每项目"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "cranbrook",
+      "name": "Cranbrook · 2D Design",
+      "university": "克兰布鲁克艺术学院 · Cranbrook Academy of Art",
+      "program": "2D Design",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://cranbrookart.edu/admissions/how-to-apply/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-02-01",
+          "title": "申请"
+        }
+      ],
+      "notes": "2027年2月1日为申请截止日，也是 Gilbert 资格和其他奖学金的优先截止日。官网方向名为 Graphic Design。",
+      "details": "【作品集】\n• SlideRoom 最多 20 件近期作品，逐件附题名、日期、材料、尺寸。\n• 单条视频建议 ≤3 分钟。\n\n【语言与考试】\n• IELTS 7 / TOEFL 新制 4.5、旧制 93，须官方送分\n注意 · IELTS Academic 必须线下考，不收 Online。\n• 托福代码 1156。\n• 英语为主要口语国家的全英授课本科或硕士可符合豁免；ESL、Post-bacc 不算。\n\n【文书与视频】\n• SOP ≤1,200 词，写研究目标、影响来源与艺术发展。\n• 申请 Gilbert 奖须另答指定题 ≤1,200 词。\n• 文书以纯文本粘贴到申请表，不保留格式。\n\n【推荐信】\n• 2 封英文信\n• 填写推荐人姓名、关系及邮箱，系统发保密上传链接。\n• 可先提交申请，再登录追踪推荐状态。\n\n【申请费】US$25，不减免\n\n【申请材料与流程】\n• 本科学位、非正式成绩单、简历，推荐人经保密链接提交。\n• 在读须列在修课程，已毕业须显示学位证明，均须英译。\n• 学历等值存疑时需自费按校方指定机构认证。\n• 各系按需邀请面试，最早 2 月中旬陆续发决定。\n• 2027/1/7 12:00 工作室生活讲座，1/21 申请准备及作品集在线答疑，报名可获回放。\n• 可另约一对一线上咨询。",
+      "portfolio": [
+        "SlideRoom ≤20 件"
+      ],
+      "language": [
+        "IELTS 7"
+      ],
+      "fees": [
+        "US$25"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "harvard-narratives",
+      "name": "Harvard GSD · Narratives",
+      "university": "哈佛大学设计研究生院 · Harvard University Graduate School of Design",
+      "program": "MDes Narratives",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.gsd.harvard.edu/offices-and-facilities/advanced-studies-programs/programs/design-studies/mdes-application-requirements/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-06T06:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "2027年1月5日 17:00（美东时间，北京时间1月6日 06:00）前交齐材料并缴费。",
+      "details": "【作品集】\n• 学术、研究或职业成果集，可含或不含视觉材料。\n• 以方法、媒介和模型呈现空间理解与研究深度。\n• 单份 PDF ≤40 MB、≤30 单页（封面和目录除外），≤150 dpi；建议 RGB、12×18 英寸、按单页排版。\n• 超过 32 MB 从 Portfolio (video) 入口上传。\n\n【语言与考试】\n• 只收 TOEFL，新制总分及各项均 ≥5，优选总分 5.5。\n• 代码 3455，符合本科全英授课条件可豁免。\n• GRE 可选。\n• 豁免限定学校清单内国家的本科，至少 3 年全日制、线下、全英语授课，须正式成绩单佐证。\n• 新制听力和口语优选 5.5，读写优选 5。\n\n【文书与视频】\n• GSD 社区短文、项目及 Narratives 方向文书，须额外交写作样本。\n• 题目与字数见网申。\n\n【推荐信（至少）】\n• 3 封\n• 申请可先交，推荐信仍须同日到，逾期超过 5 天可能不看。\n• 非英语信须推荐人自行送认证翻译，亲自上传原件和译件，并填英文问卷。\n\n【申请费】US$90 / 份，信用卡支付\n\n【申请材料与流程】\n• CV、全部获学分院校逐学期成绩单及认证译文。\n• 推荐信最好两封来自高校教师。\n• 国际院校学位初申免交 WES，录取后按学校要求补交。\n• CV 列全部教育、全职及兼职、奖项、活动、出版等，解释空档期，不限一页。\n• 中国本科录取后须自费办理 WES iCAP Course-by-Course 逐科评估。\n注意 · 初申在 Education 上传校发正式成绩单原文及认证英译，不接受教务系统截图或自助下载的成绩页面。\n• 列姓名、校名、学位、专业、授位日期；GPA 照原件，无则留空。\n• 提交后不能再补秋季成绩。\n• 同一申请季只可选一个 MDes 方向，Narratives 与 Mediums 不可同时申请，录取后不能转方向。",
+      "portfolio": [
+        "成果集"
+      ],
+      "language": [
+        "仅 TOEFL",
+        "留意单项"
+      ],
+      "fees": [
+        "US$90"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "harvard-mediums",
+      "name": "Harvard GSD · Mediums",
+      "university": "哈佛大学设计研究生院 · Harvard University Graduate School of Design",
+      "program": "MDes Mediums",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.gsd.harvard.edu/offices-and-facilities/advanced-studies-programs/programs/design-studies/mdes-application-requirements/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-06T06:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "2027年1月5日 17:00（美东时间，北京时间1月6日 06:00）前交齐材料并缴费。",
+      "details": "【作品集】\n• 学术、研究或职业成果集，可含或不含视觉材料。\n• 以方法、媒介和模型呈现空间理解与研究深度。\n• 单份 PDF ≤40 MB、≤30 单页（封面和目录除外），≤150 dpi；建议 RGB、12×18 英寸、按单页排版。\n• 超过 32 MB 从 Portfolio (video) 入口上传。\n\n【语言与考试】\n• 只收 TOEFL，新制总分及各项均 ≥5，优选总分 5.5。\n• 代码 3455，符合本科全英授课条件可豁免。\n• GRE 可选。\n• 豁免限定学校清单内国家的本科，至少 3 年全日制、线下、全英语授课，须正式成绩单佐证。\n• 新制听力和口语优选 5.5，读写优选 5。\n\n【文书与视频】\n• GSD 社区短文、项目及 Mediums 方向文书。\n• 题目与字数见网申。\n\n【推荐信（至少）】\n• 3 封\n• 申请可先交，推荐信仍须同日到，逾期超过 5 天可能不看。\n• 非英语信须推荐人自行送认证翻译，亲自上传原件和译件，并填英文问卷。\n\n【申请费】US$90 / 份，信用卡支付\n\n【申请材料与流程】\n• CV、全部获学分院校逐学期成绩单及认证译文。\n• 推荐信最好两封来自高校教师。\n• 国际院校学位初申免交 WES，录取后按学校要求补交。\n• CV 列全部教育、全职及兼职、奖项、活动、出版等，解释空档期，不限一页。\n• 中国本科录取后须自费办理 WES iCAP Course-by-Course 逐科评估。\n注意 · 初申在 Education 上传校发正式成绩单原文及认证英译，不接受教务系统截图或自助下载的成绩页面。\n• 列姓名、校名、学位、专业、授位日期；GPA 照原件，无则留空。\n• 提交后不能再补秋季成绩。\n• 同一申请季只可选一个 MDes 方向，Narratives 与 Mediums 不可同时申请，录取后不能转方向。",
+      "portfolio": [
+        "成果集"
+      ],
+      "language": [
+        "仅 TOEFL",
+        "留意单项"
+      ],
+      "fees": [
+        "US$90"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "mit-fs",
+      "name": "MIT · Future Sketches",
+      "university": "麻省理工学院媒体实验室 · MIT Media Lab",
+      "program": "Future Sketches Group",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://oge.mit.edu/programs/media-arts-and-sciences/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2026-12-16T12:59+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "MAS 网申截止 2026年12月15日 23:59（美东时间，北京时间12月16日 12:59）。Future Sketches 研究组本轮是否招生仍待确认。",
+      "details": "【作品集】\n• 研究组各有要求，准备与方向相关的电子作品集，Future Sketches 是否招新须单独确认。\n• 仅收电子版，建议 URL 或 PDF，注明项目与所选组的关联、阅读提示。\n• 不要直接发给导师。\n\n【语言与考试】\n• IELTS 7 / TOEFL iBT 100（旧制）/ DET 135 / Cambridge 185。\n注意 · 不收 GRE。\n• 提交前须自报成绩，正式 IELTS/TOEFL 电子成绩可后到。\n\n【文书与视频】\n• 个人陈述 ≤500 词；研究目标陈述建议 ≤2 页，开头列目标组及导师，保持与网申一致。\n• 不允许使用 AI 生成申请内容。\n\n【推荐信（至少）】\n• 3 封\n• 教师或主管评价研究、创意思考和批判能力。\n• 必要时可晚交，但 12/15 当周即开始审核。\n\n【申请费】\n• US$90\n• 本轮 MAS 已发完减免名额。\n\n【申请材料与流程】\n• MAS 理学硕士网申、非正式成绩单、CV、语言成绩。\n• 选择最多 3 个研究组或导师。\n• 仅受邀面试。\n• 研究目标陈述要分别解释为何选择目标组、MAS 和 Media Lab。\n• 迟交的推荐信和语言成绩不保证纳入评审。\n• 个人陈述可从一次挑战及其对研究视角的影响切入。",
+      "portfolio": [
+        "研究组电子作品集"
+      ],
+      "language": [
+        "IELTS 7"
+      ],
+      "fees": [
+        "US$90"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "mica-ma",
+      "name": "MICA · Graphic Design MA",
+      "university": "马里兰艺术学院 · Maryland Institute College of Art",
+      "program": "Graphic Design (M.A.)",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.mica.edu/academics/graduate-programs/graphic-design-ma/application-procedures/",
+      "events": [],
+      "notes": "线下 MA 的 2027 年截止日尚未核实。官网只列首轮1月19日、次轮3月19日，未标年份。线上 MA 另有安排。",
+      "details": "【作品集】\n• 建议 15–18 张，JPG 优先于 PDF，亦可视频。\n• 展示字体、图像、色彩与构图，草图和过程稿须配项目说明。\n\n【语言与考试】\n• IELTS 6 / TOEFL 新制 4、旧制 75。\n• 非英文材料附认证译文。\n• 送分代码 5399。\n• 认可学校的英文授课高中文凭、三年制本科学位或硕士学位，可凭成绩单或学校证明走英语教育路径。\n\n【文书与视频】≤500 词，解释教育与职业经历如何转化为平面设计研究生学习，以及个人进修目标。\n\n【推荐信（至少）】\n• 2 封\n• 允许补充材料（含推荐信）晚于截止日送达。\n\n【申请费】US$60\n\n【申请材料与流程】\n• GradCAS、最后授予学位院校成绩单、≤2 页简历，含工作、志愿服务、教育和技术能力。\n• 申请自动参评部分 merit 奖学金，无须另交。\n• 第二轮须有余位，部分项目之后可继续收件。\n• 校发英文成绩单无需额外翻译认证。\n• 中文成绩单、学位证、推荐信等须认证翻译，MICA 推荐 WES 翻译服务，并未把 WES 逐科评估列为普遍要求。\n• 初审无需正式件，委员会可在发决定前索取补件。\n• 文件疑问联系 graduate@mica.edu。\n• 国际生初申不交签证或财力资料，校方列部分 merit 奖学金覆盖学费 10%–75%。\n• 另有 2027/4/24 16:00–20:00 ET 线上作品集日，晚于官网常规两轮，不能代替申请。",
+      "portfolio": [
+        "建议15–18张",
+        "JPG优先"
+      ],
+      "language": [
+        "IELTS 6"
+      ],
+      "fees": [
+        "US$60"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "nyu-itp",
+      "name": "NYU · ITP",
+      "university": "纽约大学 · New York University (NYU)",
+      "program": "Interactive Telecommunications Program",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://itp.nyu.edu/itp/itp-graduate-admissions/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2026-12-01",
+          "title": "首轮网申"
+        },
+        {
+          "id": "3",
+          "date": "2027-01-09T12:59+08:00",
+          "title": "追加网申"
+        }
+      ],
+      "notes": "追加网申截止为北京时间 2027/01/09 12:59（美东 1/8 23:59）。错过首轮仍可申请。\n推荐信和成绩单评估报告可后补，未设单独截止日。材料齐全后开始审理。",
+      "details": "【作品集】\n• 选交。\n• 个人网站或公开 Google Drive 文件夹二选一，附作品目录、简介及个人分工。\n• 可含图像、写作、音视频。\n\n【语言与考试】\n• 接受 TOEFL、IELTS、DET、PTE 等，不设公开最低分。\n• 托福须未满两年，建议最晚 11 月考试，代码 9633。\n• 美国或全国高校均用英语授课国家的在读或已获本硕可豁免；其他情况可申请个案审核。\n注意 · 不收 TOEFL Essentials 或 IELTS Indicator。\n\n【文书与视频】\n• 个人陈述 ≤1,000 词或双倍行距 4 页。\n• 另交 ≤2 分钟视频讲一个对自己影响深刻的项目和收获。\n• 视频在 Digital Portfolio 页提交，可用 YouTube 或 Vimeo。\n• 重点讲项目如何改变自己，不必选技术难度最高的一件。\n\n【推荐信】\n• 2 封。\n• 推荐信和成绩单评估报告可在网申截止后补交，无单独截止日，材料齐全后才审理。\n• 优先推荐人线上提交，纸质邮寄会延后处理。\n\n【申请费】US$65，可申请减免\n\n【申请材料与流程】\n• CV、成绩单。\n• 非美国/加拿大本科学历须提交正式学历评估，不能仅交成绩单。\n• 简历列全部教育与工作经验（不限交互媒体），有 LinkedIn 时附链接。\n• 院系奖助申请建议 2/20 前提交 CSS Profile，美籍及符合条件者另交 FAFSA。\n• ITP 开放日页提供 11/16 线上回放。\n• 非美加本科通常须 NACES 成员（如 WES、ECE）直送认证报告，在读亦需。\n• 可用普通报告，不强制逐科。",
+      "portfolio": [
+        "选交网站或云盘"
+      ],
+      "language": [
+        "无公开最低分"
+      ],
+      "fees": [
+        "US$65"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "parsons",
+      "name": "Parsons · Communication Design",
+      "university": "帕森斯设计学院 · Parsons School of Design",
+      "program": "Communication Design (MPS)",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.newschool.edu/parsons/how-to-apply-graduate/",
+      "events": [],
+      "notes": "2027 年优先申请截止日尚未核实。官网列1月5日，未标年份。之后仅有余位时受理。",
+      "details": "【作品集】\n注意 · ≤20 张 JPEG，1920×1080，不收 PDF。\n• 展示排印、层级、节奏与过程，注清个人角色。\n• 可另附动态媒体与可操作原型链接。\n\n【语言与考试】\n• IELTS 7 / TOEFL 旧制 92、新制 5，写作口语均 5，成绩两年内有效。\n• PTE 63 / Cambridge 185 / DET 写作 115、口语 110；TOEFL 代码 2521。\n• 美国或主教学语言为英语的大学四年制学位（至少就读 3 年）可豁免，校方保留补测权。\n\n【文书与视频】\n• 目的陈述与简历、作品集互相呼应。\n• 使用 AI 的作品或文书需说明流程及所用工具。\n• 启动网申后查看专业题，回应报考动机、对项目及学校的贡献、学术职业目标。\n\n【推荐信】2026 参考：2 封专业或学术推荐，2027 数量待确认\n\n【申请费】2026 入学曾免申请费，2027 金额待网申确认\n\n【申请材料与流程】\n• 在线申请、简历、各院校成绩单和作品集。\n• 简历 1–2 页列任职日期、职位、语言及软件技能。\n• 所有就读院校均须成绩单，即使未获学位；附评分图例或背面、英文翻译，境外已毕业者附文凭。\n• 同一学年 New School 只准报一个项目。\n• 可能受邀电话或现场面试，录取者自动评 merit 奖。\n• 以上按现有指南，2027 网申需复核。",
+      "portfolio": [
+        "≤20 张 JPEG",
+        "不收 PDF"
+      ],
+      "language": [
+        "IELTS 7",
+        "留意单项"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "pratt-cd",
+      "name": "Pratt · Communications Design",
+      "university": "普瑞特艺术学院 · Pratt Institute",
+      "program": "COMMUNICATIONS DESIGN M.F.A. (FALL ONLY) (STEM)",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.pratt.edu/admissions/graduate-admissions/apply/application-requirements/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-05",
+          "title": "优先申请"
+        }
+      ],
+      "notes": "Brooklyn 校区 STEM 项目录取和奖学金优先申请截止 2027年1月5日。",
+      "details": "【作品集】7–10 件，含必做命题视觉回应：线是什么、能做什么？可含视觉实验、研究、个人或职业项目。\n\n【语言与考试】\n• IELTS 6.5 / TOEFL 新制 4、旧制 85 / DET 115 / Cambridge 176 / PTE 57。\n注意 · 不收 TOEFL MyBest。\n• 当前在读或近两年毕业于受认可美国院校或同等全英授课海外本科、硕士的学生可申请豁免；达到最低线仍可能被要求口试。\n\n【文书与视频】SOP ≤2 页，选本项目最有共鸣的一项学习成果，说明计划如何在设计实践中体现。\n\n【推荐信（至少）】2 封\n\n【申请费】国际生 US$90（2026–27 收费表）\n\n【申请材料与流程】\n• 本科及其他高等教育逐科正式成绩单扫描件，非英文原件附认证译文。\n• 无需设计本科。\n• 校方可要求逐科认证，含部分非美三年制学位。\n• 认证可用 WES、ECE、IEE 等。\n• 学校提供英译版则无需另找翻译机构。\n• 是否需逐科评估可将最新英文成绩单发 admissions@pratt.edu 确认；如需，由评估机构向 Pratt 提供正式英文报告。\n• 开课前交列明授位的最终正式件，可走 Parchment、National Student Clearinghouse、e-Scrip-Safe，或请教务处寄 Pratt Institute, Office of Graduate Admissions, 200 Willoughby Avenue, Brooklyn, NY 11205。\n• 勿寄唯一原件，不退回。\n• 过去一年申过 Pratt 研究生，或有招生说明会、咨询或访校证明，可申请免申请费。\n• 审核通常需 2–3 个工作日。",
+      "portfolio": [
+        "7–10 件",
+        "含「线」命题"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "DET 115"
+      ],
+      "fees": [
+        "国际 US$90",
+        "上季参考"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "risd-gd",
+      "name": "RISD · Graphic Design",
+      "university": "罗德岛设计学院 · Rhode Island School of Design",
+      "program": "Graphic Design",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.risd.edu/admissions/graduate/apply-risd",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-05",
+          "title": "申请"
+        }
+      ],
+      "notes": "网申截止 2027年1月5日。1月15日只截止助学金申请。",
+      "details": "【作品集】\n• 10–20 件视觉作品。\n• 先提交 RISD 网申，获取 applicant ID 后登录 SlideRoom 递交作品与专业补充材料。\n\n【语言与考试】\n• IELTS 7 / TOEFL 新制 5、旧制 93 / DET 120。\n• 免 GRE。\n注意 · 收 TOEFL MyBest、Home Edition、IELTS UKVI，不收 UKVI General。\n• 英文教学经历须邮件申请豁免。\n• 托雅送分可能需 3 周，DET 最多约 4 天。\n\n【文书与视频】\n• 500–750 词，阐述攻读研究生的兴趣和目标。\n• 另可选交 ≤500 词的补充短文，说明某段经历或身份背景怎样影响自己的创作过程。\n\n【推荐信】\n• 3 封，教师或熟悉本人学术、艺术成果的专业人士\n• 通过 applicant portal 邀请，若无法在线提交，推荐人可发至 admissions@risd.edu 或寄纸件。\n\n【申请费】US$60\n\n【申请材料与流程】\n• 全部本科、研究生阶段非正式成绩单，显示已获或预计获得本科学位。\n• 非英语学历文件须由认可译员翻译。\n• 学校未列平面设计专属的附加作品格式，按研究生通用项提交。\n• 学校已出具英文成绩单可直接提交。\n• 入学须补最终正式件，由学校电子直送 admissions@risd.edu。\n• 2026 新生指南中秋季生为 7/1 前，暑期开学项目为 6/1 前；仅供准备，2027 日期待更新。\n• 点评不计入录取，不能代替正式递交。",
+      "portfolio": [
+        "10–20 件",
+        "SlideRoom"
+      ],
+      "language": [
+        "IELTS 7",
+        "DET 120"
+      ],
+      "fees": [
+        "US$60"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "saic",
+      "name": "SAIC · Visual Communication",
+      "university": "芝加哥艺术学院 · School of the Art Institute of Chicago",
+      "program": "Visual Communication Design",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.saic.edu/visual-communication-design/graduate/mfa-studio-admissions-information",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-11T13:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "2027年1月10日 23:00 前提交申请（芝加哥时间，北京时间1月11日 13:00）。2026年12月15日前申请费 US$45，常规 US$90。",
+      "details": "【作品集】\n• 近期作品 15–20 张静图，或 ≤10 分钟时基作品，可混合，每张折合约 30 秒。\n• JPG/GIF/PDF 单件 ≤5MB。\n• SlideRoom 姓名、邮箱等须与网申完全一致。\n• 视频单件 ≤60 MB，音频 MP3 ≤10 MB，文字文件须 PDF ≤10 MB。\n\n【语言与考试】\n• IELTS 6.5 / TOEFL 新制 4.5、旧制 85 / DET 120。\n• 英语母语、美国认证大学学士、或主教学语言为英文的大学学士可免。\n\n【文书与视频】\n• 500–700 词 PDF，说明创作路径、未来方向与 SAIC 如何支持职业目标。\n• 初审通过者受邀面试。\n\n【推荐信（至少）】2 封\n\n【申请费】12/15 前 US$45，常规 US$90\n\n【申请材料与流程】\n• 成绩单、简历、语言成绩。\n• 先付网申费，再进入专业申请页面提交作品并请求推荐信。\n• 初审可上传非正式成绩单 PDF/JPG，在读可交前三年成绩。\n• 非英文附正式逐字翻译，录取后由院校直送。\n• 1 月底发初选通知，2 月中旬邀请制面试，可远程。\n• 2027年1月7日 08:00–14:00（芝加哥时间）线上申请答疑。",
+      "portfolio": [
+        "15–20 张或影音≤10分"
+      ],
+      "language": [
+        "IELTS 6.5"
+      ],
+      "fees": [
+        "12月15日前 US$45",
+        "常规 US$90"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "usc-design",
+      "name": "USC Roski · MFA Design",
+      "university": "南加州大学 · University of Southern California",
+      "program": "Design (MFA)",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://roski.usc.edu/graduate-admission/",
+      "events": [],
+      "notes": "院系奖学金优先日为1月15日，官网未标年份。有余位时接受申请至5月底。",
+      "details": "【作品集】\n• 可交 20–25 张静图，标注题名、媒介、尺寸与年份。\n• 动态作品超过 60MB 可外链，须在 SlideRoom Documents 提示。\n• 注明分工与节选背景。\n• 交互作品制作导览或线性录像，配解说和截图，写标题、创作日期和简介；视频建议至少 640×480，宽屏 720×480。\n\n【语言与考试】\n• 2027 硕士免校内 ISE 标准：IELTS 总 6.5、各项 6；TOEFL 新制总 4.5、各项 4。\n• 非录取保证。\n• TOEFL 代码 4852，成绩须两年内电子直送；PTE 免 ISE 标准 61、各项 53。\n• 非英语国家的全英授课项目本身不构成豁免。\n\n【文书与视频】设计陈述 ≤500 词，建议经 SlideRoom 提交。\n\n【推荐信（至少）】\n• 3 封\n• 首选 USC 研究生网申直传，必要时可由推荐人寄送 Roski。\n\n【申请费】US$105 + SlideRoom US$20\n\n【申请材料与流程】\n• USC 网申与 SlideRoom 分别提交。\n• 各校成绩单、简历或 CV；国际生正式录取前按要求补资金证明和护照。\n• 网申后约 2–3 个工作日收到 10 位 USC ID。\n• 使用该编号寄送正式成绩单，电子件由院校直送 etrans@usc.edu。\n• 非英文成绩单附逐字英译，WES 或 ECE 报告不能替代。",
+      "portfolio": [
+        "20–25 张静图",
+        "SlideRoom"
+      ],
+      "language": [
+        "免 ISE 6.5",
+        "单项 6"
+      ],
+      "fees": [
+        "网申 $105＋作品 $20"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "yale-gd",
+      "name": "Yale · Graphic Design",
+      "university": "耶鲁大学艺术学院 · Yale School of Art",
+      "program": "Graphic Design",
+      "region": [
+        "美国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://art.yale.edu/apply/how-to-apply",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-11T12:59+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "北京时间 2027/01/11 12:59 前提交网申（美东 1/10 23:59）。推荐信迟交可能错过首轮评审。",
+      "details": "【作品集】\n• 最多 20 件，不能全部为视频。\n• 视频最多 3 件，每条 ≤2 分钟。\n• 重视近年自发项目，客户或合作项目在评论栏说明分工。\n• Slate 按年份从早到晚固定排序。\n注意 · 媒体 ≤5 MB，不收 GIF 或演示文稿。\n注意 · 单图注明标题 ≤30 字符、日期、媒介、一句描述，标题和描述不要署名。\n注意 · 视频禁片头字幕、署名和额外静帧展示。\n\n【语言与考试】\n• 建议 IELTS 7 / TOEFL iBT 100（旧制）/ DET 120；TOEFL 代码 3982。\n• 本科以英语为主要授课语言（非 ESL）可免。\n• 无 GRE。\n\n【文书与视频】\n• 英文 1 页，建议不超过 500 词，说明当前创作、兴趣与影响、个人经历如何塑造研究，以及此时赴 Yale 深造的目标。\n\n【推荐信】3 封，优先相关领域从业者或教师\n\n【申请费】US$100，不减免\n\n【申请材料与流程】\n• 网申、简历、成绩单、推荐信、作品集及所需语言成绩。\n• 国际生各材料使用护照法定姓名，CV ≤2 页。\n• 初审可交非正式成绩单，入围后交正式成绩单。\n• 认可院校学士或获认可四年制艺术学校文凭。\n• 使用 School of Art 独立申请系统，勿走 Yale GSAS。\n• 2 月上旬通知入围，2 月中下旬 Zoom 面试，平面方向须屏幕共享补充作品。\n• 录取后 4/15 前确认入读。",
+      "portfolio": [
+        "≤20 件",
+        "视频≤3 件",
+        "每条≤2分"
+      ],
+      "language": [
+        "建议 IELTS 7",
+        "建议 DET 120"
+      ],
+      "fees": [
+        "US$100",
+        "不减免"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "goldsmiths",
+      "name": "Goldsmiths · Expanded Practice",
+      "university": "伦敦大学金史密斯学院 · Goldsmiths University of London",
+      "program": "MA Design: Expanded Practice",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.gold.ac.uk/pg/ma-design-expanded-practice/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-02-01",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-05-17",
+          "title": "第二轮申请"
+        }
+      ],
+      "notes": "首轮截止 2027年2月1日。次轮从2月2日开放至5月17日，之后仅有余位时受理。",
+      "details": "【作品集】\n• 5 个项目，展示草图、实验和迭代。\n• 附 500–1,000 词选作反思，合并为单份 PDF，命名 Portfolio。\n\n【语言与考试】IELTS 6.5，写作 6.5，其余 ≥6.0\n\n【文书与视频】\n• 按系统模板分栏填写动机、学术背景和经历。\n• 非设计背景准备 500–700 词主题短文及 Creative Document。\n• 必须写明 Studio 第一、第二志愿及长期学术目标。\n• 2027/28 方向包括传播与体验、时尚与身体、思辨与未来、交互与实验、空间与参与、文化与生态。\n\n【推荐信】1\n\n【申请材料与流程】\n• 成绩单或学历证书、推荐人邮箱或学术推荐信，备面试。\n• 录取必须通过面试，海外申请人可线上。\n• 准备介绍自身背景对创作的影响、学习预期、选择项目的理由、两个 Studio 志愿，可带草图本和写作样本。\n• 相关本科通常需二等或同等水平；非相关学历可凭设计实务和创作经历评估。\n• 优先选近五年就读院校的教师。\n• 近五年未全日制就读可请雇主推荐。\n注意 · 可自行上传或由校方发链接给推荐人，不接受亲友推荐。",
+      "portfolio": [
+        "5 项 PDF",
+        "含过程",
+        "反思 500–1000 词"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "写6.5 其余6"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "kingston-ma",
+      "name": "Kingston · Graphic Design MA",
+      "university": "金斯顿大学 · Kingston University London",
+      "program": "Graphic Design MA",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.kingston.ac.uk/study/postgraduate/graphic-design-ma",
+      "events": [],
+      "notes": "2027 秋季滚动审理，满位即关闭，没有固定截止日。",
+      "details": "【作品集】提交平面设计作品集，体现调研、概念发展和视觉表达。\n\n【语言与考试】\n• Kingston School of Art 研究生 IELTS Academic 6.5，听说读写各 ≥5.5。\n\n【文书与视频】PS 说明申请 Kingston 和本课程的原因、未来用途，国际生另述赴英动机。\n\n【推荐信】\n• 学校研究生统申清单未列固定封数。\n• 若为有条件录取，可能另要求推荐。\n\n【申请材料与流程】\n• 校内直申，英语成绩可后补。\n• 通过课程页选择入学季进入 OSIS，上传护照照片页、学历证书及成绩单、在读状态、PS；材料异名需附更名证明。\n• 补件通知见申请门户。",
+      "portfolio": [
+        "调研及视觉表达"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "kingston-foundation",
+      "name": "Kingston · Foundation",
+      "university": "金斯顿大学 · Kingston University London",
+      "program": "Kingston School of Art · Foundation Diploma in Art, Design & Media Practice",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "预科"
+      ],
+      "url": "https://www.kingston.ac.uk/study/foundation/foundation-diploma-in-art-design-media-practice",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-04-02T01:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "北京 04/02 01:00 海外生网申\n海外生网申截止 2027年4月1日 18:00，本土生截止 2027年2月1日 18:00，均为英国时间，逾期不收。\n图片清单另写2月1日，未明确海外生是否也须提前交图。建议按2月1日备好图片，并向校方确认。1月13日开放日线上 10:00–12:00、线下 14:00–16:30（英国时间）。",
+      "details": "【作品集】\n• 课程页所链 Dropbox 指南要求恰好 40 张照片：成品 5 张、创作过程 15 张、Draw This! 观察写生系列 10 张、Things I Like 灵感收藏 10 张。\n• 写生从陌生地点、初看影片、全新旅程三选一，过程可含失败实验。\n• 只建一个 Dropbox 文件夹，按类别编号如 observational_1、observational_2。\n\n【语言与考试】IELTS for UKVI 5.0，各项 ≥4.5\n\n【文书与视频】课程页当前链接的数字指南要求 300 词 PS，写影响创作的因素、抱负及未来计划。\n\n【推荐信】校方数字作品集指南列出 Dropbox 图片与个人陈述，未说明是否另需推荐信，须核对网申表。\n\n【申请材料与流程】\n• 按海外生通道直申，同时备齐作品材料。\n• 填表时即提供 Dropbox 文件夹链接，可先交申请，再于截止前补齐图片。",
+      "portfolio": [
+        "Dropbox 恰好40张"
+      ],
+      "language": [
+        "IELTS 5",
+        "留意单项"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "rca-vc",
+      "name": "RCA · Visual Communication",
+      "university": "皇家艺术学院 · Royal College of Art (RCA)",
+      "program": "Visual Communication",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.rca.ac.uk/study/programme-finder/visual-communication-ma/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-08T20:00+08:00",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-03-23T20:00+08:00",
+          "title": "第二轮申请"
+        },
+        {
+          "id": "5",
+          "date": "2027-06-02T19:00+08:00",
+          "title": "第三轮申请"
+        }
+      ],
+      "notes": "网申截止（北京时间）\n首轮 2027/01/08 20:00，2/19 前放榜\n二轮 03/23 20:00，5/5 前放榜\n末轮 06/02 19:00，7/14 前放榜\n英国当地均为中午 12:00。最多申请两个项目，录取后三周内确认并交押金。",
+      "details": "【作品集】\n• PDF ≤25 页，≤5 个项目，建议 2 主 3 辅。\n• 开篇 ≤200 词说明实践在 MA 期间及之后如何发展，每件作品简述。\n\n【语言与考试】\n• IELTS 6.5，各项 ≥5.5\n• 招生时间页列硕士英语补交日 2027-06-11，但所列星期与日期不符，第三轮放榜更晚，以 offer 通知核实。\n• 近 5 年在英语为主国家的大学获 2:1 或以上学位可按项目规定豁免。\n\n【文书与视频】\n• 300 词 PS 谈动机、经历和未来。\n• 2 分钟正面出镜陈述拟研究项目、方法和社会语境，提案不可由 AI 生成。\n\n【推荐信】\n• 按项目通知。\n• 若要求推荐，RCA 直接联系推荐人填写表单，未公布本项目固定数量。\n\n【申请费】无需申请费\n\n【申请材料与流程】\n• RCA 网申，线上作品集、陈述及视频。\n• 最多上传两段既往学历；递交后不可自行追加文件，缺件由招生办联系。\n• 2027 录取不可延期。\n• 准备护照图像、已获或预计学历与英语证明。",
+      "portfolio": [
+        "PDF ≤25 页",
+        "≤5 项"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "单项 5.5"
+      ],
+      "fees": [
+        "免申请费"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "cambridge",
+      "name": "Cambridge · Arts & Education",
+      "university": "剑桥大学 · University of Cambridge",
+      "program": "MPhil in Education (Arts, Creativity & Education)",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/ededmpeac/apply",
+      "events": [
+        {
+          "id": "1",
+          "date": "2026-12-08",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-01-11",
+          "title": "第二轮申请"
+        },
+        {
+          "id": "5",
+          "date": "2027-02-25",
+          "title": "第三轮申请"
+        }
+      ],
+      "notes": "首轮及资助申请截止 2026年12月8日。第二轮截止 2027年1月11日，最后一轮截止 2027年2月25日。无需提前联系导师。",
+      "details": "【作品集】常规申请材料未列作品集，需交指定笔试任务。\n\n【语言与考试】\n• IELTS 7.5，各项 ≥7.0\n• 课程页另列 TOEFL iBT 旧制 110，四项各 ≥25。\n• C1 Advanced A/B 总分 193、各项 ≥185 并参加语言中心评估；C2 Proficiency 总分 ≥200、各项 ≥185。\n\n【文书与视频】\n• 教育学院 ACE 专题页下载 written task 并上传。\n• 申请理由 ≤1,500 字符。\n• 2027 项目页链接的题目 PDF（文件名沿用 2023）要求 1,000 词短文，结合学术文献与实践案例回应艺术研究/创作经历、感兴趣的教育研究与实践及理由、批判性定义艺术/创造力/教育并阐明三者关系。\n• 可附学术写作样本，无需研究计划。\n\n【推荐信】\n• 2 封。\n• 在读或毕业 ≤3 年通常交 2 位学术推荐。\n• 离校 4–6 年如无法凑齐可用 1 学术+1 职业，超过 6 年且无学术推荐时可用 2 职业。\n\n【申请费】£85 / 项目，符合条件可减免\n\n【申请材料与流程】\n• 成绩单、CV、英语证明、2 封推荐信，推荐信须按时送达。\n• 要求良好英制 2:1 或同等学历，有艺术/教育相关背景或教学经历更佳。",
+      "portfolio": [
+        "未列独立作品集"
+      ],
+      "language": [
+        "IELTS 7.5",
+        "留意单项"
+      ],
+      "fees": [
+        "£85"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "edinburgh",
+      "name": "Edinburgh · Graphic Design",
+      "university": "爱丁堡大学 · University of Edinburgh",
+      "program": "Graphic Design",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/735-graphic-design",
+      "events": [
+        {
+          "id": "1",
+          "date": "2026-12-14",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-05-31",
+          "title": "第二轮申请"
+        }
+      ],
+      "notes": "首轮须在 2026年12月14日前交齐材料，次轮须在 2027年5月31日前交齐，可能提前关闭。\n预计最迟分别于 2027年3月18日、6月30日通知。",
+      "details": "【作品集】\n• 单份 16:9 PDF，≤30 页、≤50MB。\n• ≤3 页分析一位设计师或设计运动，另选 ≤5 项既往作品，呈现调研、实验、成品和反思。\n• 顺序为全名封面、设计史专题、项目、封底。\n• 网申几天后按邮件在 Applicant Hub 上传单文件；系统单文档限 4MB，超出则把免登录免密云盘链接放进 Word 文件上传。\n• 进入评审后不可替换。\n\n【语言与考试】\n注意 · IELTS Academic 7.0，各项 ≥6.0，不接受单项重考。\n• TOEFL iBT（含 Home Edition）2026-01-21 前总分 100、各项 ≥20；该日起总分 5.0、各项 ≥4.0。\n• 不认 MyBest。\n\n【文书与视频】\n• 个人陈述，说明相关知识、培训与技能。\n• PS 正式英文 ≤3,500 字符（约 500 词），写学术背景、兴趣、学习目的和动机。\n\n【推荐信】0（初申通常不需要）\n\n【申请费】免费\n\n【申请材料与流程】\n• 学位证、成绩单、非英文材料认证翻译件、英语证明。\n• 相关本科英制 2:1 或同等学历，方向可为平面设计、插画或艺术设计。",
+      "portfolio": [
+        "16:9 PDF ≤30页",
+        "≤50 MB"
+      ],
+      "language": [
+        "IELTS 7",
+        "单项 6"
+      ],
+      "fees": [
+        "免申请费"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "oxford",
+      "name": "Oxford · Fine Art",
+      "university": "牛津大学 · University of Oxford",
+      "program": "Master of Fine Art (MFA)",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/mfa-fine-art",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-05T20:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "唯一一轮申请截止 2027年1月5日 12:00（英国时间，北京时间当日 20:00）。作品链接须保持可访问至面试结束。\n预计2月初发邀请，月中 Teams 面试约15分钟，先讲作品再答问，不宜照稿读。2月底前在自助门户查结果。",
+      "details": "【作品集】\n• 近期作品 ≤15 张静态图和/或总时长 ≤12 分钟的影音作品。\n• 仅标标题、媒介、尺寸、日期。\n• Written work 上传单页 PDF，只放一个免密链接，不上传作品集本体。\n• 若 AI 是创作不可分割的部分，需在媒介中标明。\n• 避免 Dropbox 及需访问授权的平台。\n\n【语言与考试】\n• IELTS Academic 7.5，各项 ≥7.0\n• Cambridge C1/C2 总分 191、各项 ≥185。\n注意 · 项目页暂不接受 2026-01-21 起新版 TOEFL，旧制 110，听 22、读 24、说 25、写 24。\n\n【文书与视频】英文 PS ≤1,000 词，结合艺术家、展览与思想脉络说明实践和申请动机。\n\n【推荐信】\n• 登记 3 位，建议至少 2 位学术推荐；长期离校者可用最多 2 位职业推荐。\n• 截止时 2 封到齐且其余材料完整可能先审，仍可要求第 3 封。\n\n【申请费】£75\n\n【申请材料与流程】\n• 正式成绩单与认证译文、CV（建议 1–2 页）、3 名推荐人。\n• 通常要求纯艺或相关本科一等或较强 2:1。\n• 跨专业需强纯艺作品集，长期离校者可依作品个案审理。",
+      "portfolio": [
+        "≤15张或影音≤12分"
+      ],
+      "language": [
+        "IELTS 7.5",
+        "留意单项"
+      ],
+      "fees": [
+        "£75"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "reading",
+      "name": "Reading · Graphic Communication",
+      "university": "雷丁大学 University of Reading · University of Reading",
+      "program": "Graphic Communication Design",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://www.reading.ac.uk/ready-to-study/study/subject-area/graphic-communication-and-design-ug/ba-graphic-communication",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-14T02:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "北京 01/14 02:00 截止\nUCAS 平等审理截止 2027年1月13日 18:00（英国时间）。补录另有安排。官网专业名为 BA Graphic Communication。",
+      "details": "【作品集】\n• UCAS 初筛后按邮件邀请在两周内回复。\n• 交单份 PDF 附件、无需登录的文件链接或作品网站。\n• 件数不限，可含未完成项目，精选近期作品，纳入草图本、过程稿与预备素描，展示字体、排版及图文关系。\n\n【语言与考试】IELTS 6.5，各项 ≥5.5\n\n【文书与视频】\n• UCAS 个人陈述，按系统分题填写。\n• 三题合计 ≤4,000 字符（含空格），每题至少 350 字符。\n\n【推荐信】1\n\n【申请费】£34.50（UCAS 最多五志愿）\n\n【申请材料与流程】通过 UCAS 申请，A-level BBB 或等效学历、推荐信。",
+      "portfolio": [
+        "受邀后两周内交 PDF"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "£34.50"
+      ]
+    },
+    {
+      "spec": {
+        "extensions": [
+          "pdf"
+        ],
+        "maxPages": 25,
+        "maxBytes": 512000000
+      },
+      "id": "csm-gcd",
+      "name": "CSM · Graphic Communication",
+      "university": "伦敦艺术大学 UAL · University of the Arts London",
+      "program": "CSM · Graphic Communication Design",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/postgraduate/ma-graphic-communication-design-csm",
+      "events": [
+        {
+          "id": "1",
+          "date": "2026-12-01T21:00+08:00",
+          "title": "首轮网申"
+        },
+        {
+          "id": "2",
+          "date": "2026-12-15T21:00+08:00",
+          "title": "首轮作品集"
+        },
+        {
+          "id": "3",
+          "date": "2027-02-17T21:00+08:00",
+          "title": "二轮网申"
+        },
+        {
+          "id": "4",
+          "date": "2027-03-03T21:00+08:00",
+          "title": "二轮作品集"
+        }
+      ],
+      "notes": "均在北京时间 21:00 截止（英国 13:00）\n首轮 2026/12/01 网申，12/15 交作品集\n二轮 2027/02/17 网申，03/03 交作品集\n个人邮件若要求更早，以邮件为准。错过首轮作品集截止不自动转轮，也不能次轮重申同专业。两轮最晚分别于2027年3月12日、5月7日出结果。次轮后有余位可续申。",
+      "details": "【作品集】\n• PebblePad 横版 A4/Letter PDF ≤25 页，实践类和批判实验类各 2–3 个项目。\n• 每图 ≤50 词或每项目 ≤200 词，标注日期、团队分工。\n注意 · 按课程特指的 PDF 规格交至 PebblePad，不可以网站链接代替。\n• 平台通用单文件上限 512MB。\n\n【语言与考试】IELTS 6.5，各项 ≥5.5\n\n【文书与视频】\n• 两段各 200–300 词：任选课程四大特色之一阐释与目标的联系。\n• 再分析他人的实验项目如何挑战平面传播设计的惯例。\n\n【推荐信】国际生准备学术推荐，数量与上传时间以 UAL Portal 通知为准。\n\n【申请材料与流程】\n• 首阶段提交 CV 和指定双题短文，替代常规 PS。\n• CV 列教育、资历、工作/志愿、作品链接及最新英语成绩。\n• 非英国籍须尽快在 UAL Portal「My Applications」填移民经历表，即使从未在英国学习。\n注意 · 成绩单需正式英文版，不收截图。\n• 英语证明通常录取后按通知交。\n• 入围线上面试 15–20 分钟。",
+      "portfolio": [
+        "PDF ≤25 页",
+        "两类各 2–3 项"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "单项 5.5"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "lcc-vc",
+      "name": "LCC · Visual Communication",
+      "university": "伦敦艺术大学 UAL · University of the Arts London",
+      "program": "LCC · MA Design for Visual Communication",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/postgraduate/ma-design-for-visual-communication-lcc",
+      "events": [
+        {
+          "id": "1",
+          "date": "2026-12-01T21:00+08:00",
+          "title": "首轮网申"
+        },
+        {
+          "id": "2",
+          "date": "2026-12-15T21:00+08:00",
+          "title": "首轮作品及视频"
+        },
+        {
+          "id": "3",
+          "date": "2027-02-17T21:00+08:00",
+          "title": "二轮网申"
+        },
+        {
+          "id": "4",
+          "date": "2027-03-03T21:00+08:00",
+          "title": "二轮作品及视频"
+        }
+      ],
+      "notes": "均在北京时间 21:00 截止（英国 13:00）\n首轮 2026/12/01 网申，12/15 交作品集和视频\n二轮 2027/02/17 网申，03/03 交作品集和视频\n个人邮件若要求更早，以邮件为准。错过首轮作品集截止不自动转轮，也不能次轮重申同专业。两轮最晚分别于2027年3月12日、5月7日出结果。2027年2月10日 LCC 开放夜 16:00–20:00，须预订。",
+      "details": "【作品集】\n• PebblePad ≤20 页含首页视频，最多 5 个近期项目，体现概念研究、制作过程和实验。\n• 视频和 19 页以内作品同时提交。\n• 配文说明动机、发展、实现和影响，合作项目署明本人角色。\n• PebblePad 单文件 ≤512MB、图像长宽各 ≤4,000px，可用 JPG/PNG 和 MP4/MOV。\n\n【语言与考试】IELTS 6.5，各项 ≥5.5\n\n【文书与视频】\n• Study proposal 300–500 词，含课题、目标、方法、理论语境和意义。\n• 2–3 分钟英语出镜，讲一个挑战设计认知的项目及报考原因。\n• PS ≤500 词，写选课动机、当下实践与未来计划及相关教育或经历。\n\n【推荐信】国际生准备学术推荐，数量与上传时间以 UAL Portal 通知为准。\n\n【申请材料与流程】\n• CV 含教育、工作、语言成绩和网络作品链接，首阶段另交 PS、研究计划。\n• 非英国籍须尽快在 UAL Portal「My Applications」填移民经历表，即使从未在英国学习。\n注意 · 成绩单需正式英文版，不收截图。\n• 英语证明通常录取后按通知交。\n• 入围线上面试 15–20 分钟。",
+      "portfolio": [
+        "≤20页",
+        "≤5项"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "ual-foundation",
+      "name": "UAL · Foundation",
+      "university": "伦敦艺术大学 UAL · University of the Arts London",
+      "program": "Foundation Diploma in Art and Design",
+      "region": [
+        "英国"
+      ],
+      "degree": [
+        "预科"
+      ],
+      "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/pre-degree-courses/ual-foundation-diploma-in-art-and-design",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-27T21:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "北京时间 2027/01/27 21:00 前申请（英国 13:00），有余位可续申。\n£7,000 国际预科奖学金截止 2/26。",
+      "details": "【作品集】\n• PebblePad ≤25 页，近期观察写生、实验性草图、分镜、在制过程，注释技法及发展。\n• 展示拼贴、造型、摄影、视频或织物等跨材料实验。\n• PebblePad 单文件 ≤512MB、图像长宽各 ≤4,000px，网站链接不可替代。\n\n【语言与考试】IELTS 5.0，各项 ≥4.5\n\n【文书与视频】PS ≤500 词，说明选课原因、当前创作、未来方向及相关教育经历。\n\n【推荐信】UAL 预科申请按需索取学术或个人推荐，非全部课程强制。\n\n【申请材料与流程】初次网申含个人陈述，收到邀请后上传作品集。",
+      "portfolio": [
+        "PebblePad ≤25页"
+      ],
+      "language": [
+        "IELTS 5",
+        "留意单项"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "artez-zwolle",
+      "name": "ArtEZ Zwolle · Graphic Design",
+      "university": "阿特兹艺术大学 ArtEZ · ArtEZ University of the Arts",
+      "program": "Graphic Design · Zwolle",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://www.artez.nl/en/programmes/bachelor/graphic-design-zwolle",
+      "events": [],
+      "notes": "网申截止日尚未核实。2027年2月13日、3月31日、5月15日均为全日制考核日。注册、答完问卷后等邀请。3月4日开放日，9月6日开学。",
+      "details": "【作品集】\n• 现场带个人作品集及全部家庭作业，展示构思、实验、有效与失败过程。\n• 作业示例为观察写生或主题创作。\n• 当天在学院完成新任务。\n\n【语言与考试】\n• 荷兰语听说读写 B2。\n• 可交 NT2 Programme II 全四项证书。\n• 需办理居留者 5/31 前交语言证明，其余 8/31 前。\n\n【文书与视频】与两位教师面谈作品、动机、作业、灵感及创作过程。\n\n【推荐信】Zwolle 本科作品选拔流程仅列问卷、作品和考核，未列推荐信。\n\n【申请材料与流程】\n• Studielink 注册、电子问卷、校内考核。\n• 须有 HAVO/VWO/MBO4 或同等国际文凭及录取通知。",
+      "portfolio": [
+        "现场展示+家庭作业"
+      ],
+      "language": [
+        "荷兰语 B2"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "artez-arnhem",
+      "name": "ArtEZ Arnhem · Graphic Design",
+      "university": "阿特兹艺术大学 ArtEZ · ArtEZ University of the Arts",
+      "program": "Graphic Design · Arnhem",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://www.artez.nl/en/programmes/bachelor/graphic-design-arnhem",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-02-11",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-03-25",
+          "title": "第二轮申请"
+        }
+      ],
+      "notes": "2027年2月11日前上传对应3月4日面试，3月25日前上传对应4月8日面试。非欧盟申请人最迟3月25日上传。\n不能到场可申请线上面试，2月起安排。约三个工作周内通知结果。体验日为1月18日、19日。",
+      "details": "【作品集】\n• 2027 申请指南：15–20 幅图，横版多页 PDF ≤25 MB；动态作品附外链。\n• 展示成品和草图、原型，另有命题作业。\n• 书面问答完成后下载并完成所有命题，连同线上作品集上传。\n• 面试可用 A1–A3 或自带电脑展示。\n\n【语言与考试】\n• IELTS Academic 考点总分及各项≥5.5；或 TOEFL iBT ≥70（读12、听13、写15、说18，不认家考）；或 Cambridge First 及以上总分和单项≥162。\n• 英语前置教育可核豁免。\n• 需办居留者 5/31 前交证明，其余 8/31 前。\n\n【文书与视频】\n• 以书面问答说明动机、学习投入及匹配程度。\n• 现场英语面试 20–30 分钟并有实验任务；线上 Teams 约 30 分钟，提前约 24 小时收题，自备胶水纸笔，面试展示后传回成果。\n\n【推荐信】GDA 2027 申请指南的问卷、作品集和家庭作业清单未列推荐信。\n\n【申请材料与流程】\n• Studielink 注册后填问卷。\n• 须具备 HAVO/VWO/MBO4 或同等学历，GDA 2027 指南列 IB ≥28。",
+      "portfolio": [
+        "15–20图",
+        "横版 PDF ≤25 MB"
+      ],
+      "language": [
+        "IELTS 5.5",
+        "留意单项"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "wt",
+      "name": "ArtEZ · Werkplaats Typografie",
+      "university": "阿特兹艺术大学 ArtEZ · ArtEZ University of the Arts",
+      "program": "Werkplaats Typografie · Graphic Design",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://werkplaatstypografie.org/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-01",
+          "title": "邮件申请"
+        }
+      ],
+      "notes": "2027年3月1日前将 PDF 或文件分享链接发至 mail@werkplaatstypografie.org。作品集规格参考 2026 年指南。",
+      "details": "【作品集】\n• 2026 参考：PDF 最多 20 项，每项约 5 张图、说明不超过 50 词，可含书籍、网页、字体、草图和写作。\n\n【语言与考试】WT 独立评估英文能力；如有疑问仍可能要求 IELTS 6.0。\n\n【文书与视频】\n• 2026 参考：动机信写在 WT 的学习计划和期待，入围后线上面试。\n• WT 的旧版申请指南还要求自述设计师定位，面谈讨论过往作品、学习意图与期待。\n• 可向同一申请邮箱预约非正式参观。\n\n【推荐信】2026 指南清单仅列作品集、动机信和 CV，2027 待更新。\n\n【申请材料与流程】\n• 2026 参考：艺术学士或同等经验，CV 注明教育、国籍、工作及发表经历。\n• 先用同一邮箱注册 Studielink。",
+      "portfolio": [
+        "上季参考",
+        "≤20 项",
+        "每项约 5 图"
+      ],
+      "language": [
+        "独立评估",
+        "或需 IELTS 6"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "dae-ba",
+      "name": "DAE · Bachelor",
+      "university": "埃因霍芬设计学院 · Design Academy Eindhoven",
+      "program": "Bachelor Programme",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://www.designacademy.nl/page/9334/step-2-application-procedure",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-01T06:59+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "按校区时间折算，北京 03/01 06:59 截止\n材料截止 2027年2月28日 23:59。线上面试邀请通过邮件发送。1月20日线上作品集答疑。\n4月30日前提交教育经历供校方评估语言豁免。未获豁免者须在5月17日前通过 OSIRIS 补交成绩。",
+      "details": "【作品集】\n• 2 项命题作业加至少 5 项三维作品。\n• A4 或 PDF 展示草图、模型、照片与制作过程，可含自主项目。\n• 必做 The Gift of Time：把“赠予时间”转化为可体验的物件或体验。\n• 再从过夜空间、秘密容器、日常行为与社会公平、无聊激发创造、破损物件再造中任选一题；每题均须呈现研究、实验和成品。\n\n【语言与考试】\n注意 · 2027/28：考点 IELTS Academic 6.0，或 TOEFL iBT 新制4 / 旧制80，PTE Academic 61，LanguageCert Academic 65；不收 TOEFL 家考、IELTS 在线版。\n• 面试同时评估英语。\n• 指定英语国家中学文凭、符合条件的 IB 等可申请豁免。\n\n【文书与视频】申请表内写动机，Teams 面试说明创作过程及选择 DAE 的原因。\n\n【推荐信】当季 Osiris 材料清单未列推荐信。\n\n【申请材料与流程】Studielink 注册后进入 Osiris，上传个人照片、申请表、作品集。",
+      "portfolio": [
+        "2项命题",
+        "≥5项三维作品"
+      ],
+      "language": [
+        "IELTS 6",
+        "面试评估"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "dae-ma",
+      "name": "DAE · Information Design",
+      "university": "埃因霍芬设计学院 · Design Academy Eindhoven",
+      "program": "Information Design",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.designacademy.nl/page/5690/master-admissions-how-to-apply",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-30T06:59+08:00",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-03-30T05:59+08:00",
+          "title": "第二轮申请"
+        }
+      ],
+      "notes": "网申截止（按荷兰当地时间折算）\n首轮 北京 2027/01/30 06:59（荷兰 1/29 23:59）\n二轮 北京 03/30 05:59（荷兰 3/29 23:59）\n约两周后通知是否进入 Teams 面试。\n1月20日硕士开放日。4月30日前提交教育经历供校方评估语言豁免，未获豁免者须在5月17日前通过 OSIRIS 补交成绩。",
+      "details": "【作品集】\n• 单份文件，以图文呈现研究、方法与作品，可附草图、概念和未完成实验，说明批判立场。\n• 申请问答允许 PDF 或网站展示，数量自定。\n\n【语言与考试】\n注意 · 2027/28：考点 IELTS Academic 6.0，或 TOEFL iBT 新制4 / 旧制80，PTE Academic 61，LanguageCert Academic 65；不收 TOEFL 家考、IELTS 在线版。\n• 面试同时评估英语。\n• 全英文授课本科学位可申请豁免；另须能用英语写作和研究。\n\n【文书与视频】动机信右上写联系方式，说明选校、方向、论文选题与职业目标；1 分钟 MP4 自介，须露脸并发声。\n\n【推荐信】当季硕士申请材料清单未列推荐信。\n\n【申请材料与流程】\n• 本科或同等学历。\n• Studielink → Osiris，申请表、头像、PDF 简历（可放网站链接）。",
+      "portfolio": [
+        "PDF 或网站",
+        "数量自定"
+      ],
+      "language": [
+        "考点 IELTS 6",
+        "5月17日前补"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "rietveld",
+      "name": "Rietveld · Graphic Design",
+      "university": "里特维尔德学院 Gerrit Rietveld Academie · Gerrit Rietveld Academie",
+      "program": "Graphic Design",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://rietveldacademie.nl/en/page/24318/admissions-non-eu-students",
+      "events": [
+        {
+          "id": "1",
+          "date": "2026-12-15",
+          "title": "申请"
+        }
+      ],
+      "notes": "非欧盟全日制基础年申请人须在 2026年12月15日前交作品集和语言证明。插班申请期为 2027年2月1日至4月1日，须已完成至少一年艺术设计本科且有余位。\n2027年1月29日线下开放日。基础年考试在3月15日至19日当周，Teams 约15分钟，至少提前两周发命题，展示近三年作品。插班考试在5月18日至21日。考试周结束后五周内邮件通知。",
+      "details": "【作品集】\n• 一个 PDF，校方建议上限 30–40 MB。\n• 兼顾课堂作业和自主创作，压缩图片。\n• 建议至少 20–30 件或更多，文字简短。\n• 基础年即使主攻平面，也要展示其他媒介实验。\n\n【语言与考试】\n• 2027 Academic IELTS 总分和口语均≥6.0，须在作品集截止前提交，否则不审。\n注意 · 常规不接受 TOEFL、剑桥替代。\n• 英语授课本科满一年可交逐学期科目、学分成绩单等证明申请豁免。\n\n【文书与视频】基础年复试按通知完成家庭作业，面谈准备动机、灵感来源、实验过程和成果。\n\n【推荐信】非欧盟基础年首轮公布项为作品集、简历及语言证明，未列推荐信。\n\n【申请材料与流程】\n• Studielink 后查收两封邮件，凭账号登录校方系统；初选后参加入学考试。\n• 首轮须把简历放进作品集 PDF，列出教育经历、相关预备课程和工作经历。",
+      "portfolio": [
+        "单 PDF 建议上限30–40 MB"
+      ],
+      "language": [
+        "IELTS 6",
+        "留意单项"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "sandberg",
+      "name": "Sandberg · Design",
+      "university": "里特维尔德学院 Gerrit Rietveld Academie · Gerrit Rietveld Academie",
+      "program": "Sandberg Instituut · Design",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://sandberg.nl/apply",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-16T06:59+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "1/19 开放申请，1/29 开放日。按荷兰 3/15 23:59 折算，北京时间 2027/03/16 06:59 截止。录取后补行政文件并缴学费。",
+      "details": "【作品集】在线递交个人作品样本，数量及容量以 Design 申请入口为准。\n\n【语言与考试】\n• 英语授课，面试评估英语。\n• 有疑问时学校会要求补交英语母语或中学英语及格证明。\n\n【文书与视频】与作品同时上传动机信。\n\n【推荐信】Design 部门列动机信和作品样本，未列推荐信。\n\n【申请材料与流程】\n• 在线注册后提交作品及动机信。\n• 须有相关本科，录取后交文凭副本。\n• 无文凭者在申请表 Step 1 说明，另评过往教育和行业经验。\n• 2027/28 非 EU/EEA 学费 €10,597，9/1 前一次缴清。\n• 该金额为学费，不计入申请费。",
+      "portfolio": [
+        "线上作品样本",
+        "规格待核"
+      ],
+      "language": [
+        "面试评估"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "maastricht",
+      "name": "Maastricht · Visual Communication",
+      "university": "马斯特里赫特艺术学院 Maastricht Institute of Arts · Maastricht Institute of Arts",
+      "program": "Design | Visual Communication",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://www.zuyd.nl/opleidingen/vormgeving-visuele-communicatie",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-04-30",
+          "title": "申请"
+        }
+      ],
+      "notes": "Studielink 注册截止 2027年4月30日，10月1日起可注册。专业选拔从2027年3月开始，选拔后10个工作日内通知。可在1月21日线上、2月27日校内开放日提前评作品集。",
+      "details": "【作品集】第一步线上交个人作品集和动机，初审通过后按方向参加后续选拔，任务随邀请发放；可在开放日向校方预约作品预审。\n\n【语言与考试】\n• 荷兰语授课，口头、书面最低 B2。\n• 非荷语文凭须开学前证明，例如 NT2 二级。\n\n【文书与视频】第一阶段动机说明须与作品集一并线上提交。\n\n【推荐信】\n• 首阶段清单为作品集与动机，未列推荐信。\n• 第二阶段另看邀请。\n\n【申请材料与流程】\n• Studielink 注册。\n• 须有同等学历；开学年满 21 岁但无对应文凭者可申请 21+ 考试，测试语言、空间及技术理解，另须通过专业选拔。",
+      "portfolio": [
+        "线上交作品"
+      ],
+      "language": [
+        "荷兰语 B2"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "kabk-ba",
+      "name": "KABK · Graphic Design",
+      "university": "荷兰海牙皇家艺术学院 · Royal Academy of Art, The Hague (KABK)",
+      "program": "Graphic Design",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://www.kabk.nl/en/programmes/bachelor/graphic-design/admission-requirements#content",
+      "events": [
+        {
+          "id": "1",
+          "date": "2026-12-01",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-03-02",
+          "title": "第二轮申请"
+        },
+        {
+          "id": "5",
+          "date": "2027-05-01",
+          "title": "第三轮申请"
+        }
+      ],
+      "notes": "优先轮截止 2026年12月1日，常规轮截止 2027年3月2日。2027年5月1日仅在有余位时接受候补。\n三轮线上面试依次在2027年1月27日、4月7日、5月26日。1月25日、2月18日校园参观 16:30，工作坊 17:00–18:00 CET，不含个别反馈。1月27日另有线上作品咨询。",
+      "details": "【作品集】横版 PDF ≤10 MB、最多 20 页，侧重近 3 年多媒介作品，可按主题排版、嵌外链，体现创作方法。\n\n【语言与考试】\n• 非欧盟须于 2027/7/1 前交考点英语证明，9/1 仍须有效。\n注意 · IELTS、TOEFL 有效期两年，不接受 Duolingo。\n• 欧盟面试评估。\n• 校方表：考点 IELTS Academic 总分 6.0（未列小分）、TOEFL iBT 4.5、PTE Academic 61、LanguageCert Academic 65、Cambridge 或 Linguaskill 169–175；TOEIC 听读 865 且说写 335。\n• 英语授课 IB 或指定国家英语教育文凭可豁免。\n\n【文书与视频】\n• 独立 PDF 动机信，写设计经历、灵感来源、理想项目及职业规划。\n• 入围后完成家庭作业并面试展示。\n• 线上面试共 20 分钟，准备 5 分钟展示作品与命题成果，题目随邀请邮件发出。\n\n【推荐信】本专业公布的选拔材料未列推荐信。\n\n【申请材料与流程】\n• 高中学历相当于 HAVO/VWO/MBO4。\n• Studielink → OSIRIS，独立 PDF 简历 ≤2 页，列教育、工作和实习。",
+      "portfolio": [
+        "横版PDF ≤20页",
+        "≤10 MB"
+      ],
+      "language": [
+        "IELTS 6"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "kabk-nln",
+      "name": "KABK · Non Linear Narrative",
+      "university": "荷兰海牙皇家艺术学院 · Royal Academy of Art, The Hague (KABK)",
+      "program": "Non Linear Narrative",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.kabk.nl/en/programmes/master/non-linear-narrative/admission-requirements",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-02",
+          "title": "常规申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-05-01",
+          "title": "有余位才开放"
+        }
+      ],
+      "notes": "常规申请截止 2027年3月2日。5月1日仅在有余位时受理。面试暂定4月14日。\n1月26日、2月9日可预约 Teams 一对一作品咨询，每人15分钟。按确认邮件发作品，禁用 WeTransfer。",
+      "details": "【作品集】\n• 单份 PDF ≤20 MB、最多 30 页，含研究过程、草图与实验，可展示进行中的项目。\n• 每个项目说明 ≤200 词。\n• 音视频请附可直接访问的链接，最长 5 分钟，长作可剪成预告。\n\n【语言与考试】\n• 非欧盟须于 2027/7/1 前交考点英语证明，9/1 仍须有效。\n注意 · IELTS、TOEFL 有效期两年，不接受 Duolingo。\n• 欧盟面试评估。\n• 校方表：考点 IELTS Academic 总分 6.0（未列小分）、TOEFL iBT 4.5、PTE Academic 61、LanguageCert Academic 65、Cambridge 或 Linguaskill 169–175；TOEIC 听读 865 且说写 335。\n• 英语授课 IB 或指定国家英语教育文凭可豁免。\n\n【文书与视频】动机信 1 页 A4 PDF，说明个人背景、何时了解 NLN、为何此时申请及预期收获。\n\n【推荐信】本专业公布的选拔材料未列推荐信。\n\n【申请材料与流程】\n• 偏好平面设计本科和校外工作经历 ≥2 年，跨专业须展示设计能力。\n• 简历 PDF ≤2 页 A4，列教育、实践、研究与展览。\n• 录取后 7/1 前传护照信息页、本科证及成绩单、证件照和语言证明；中文文凭及成绩单附正式英文译本，合在同一附件。",
+      "portfolio": [
+        "PDF ≤30 页",
+        "≤20 MB"
+      ],
+      "language": [
+        "考点 IELTS 6",
+        "非欧盟7月1日前"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "wdka",
+      "name": "WdKA · Graphic Design",
+      "university": "威廉·德库宁学院 WdKA · Willem de Kooning Academy",
+      "program": "Graphic Design",
+      "region": [
+        "荷兰"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://www.wdka.nl/apply-for-design-or-photography/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-10",
+          "title": "注册"
+        },
+        {
+          "id": "2",
+          "date": "2027-01-17",
+          "title": "作品集"
+        }
+      ],
+      "notes": "非欧盟申请人须在 2027年1月10日前完成 Studielink 注册，1月17日前上传作品。3月14日、6月6日仅适用于欧盟及荷兰申请人。\n开放日为2月13日 10:00–15:00，晚于非欧盟截止日。",
+      "details": "【作品集】\n• 10–25 件，合成 1 份 PDF 或 PowerPoint ≤50 MB，文件名带姓名。\n• 标注草图、迭代与成品；视频和网站链接同时放入文件及系统，不交网盘或 ZIP。\n\n【语言与考试】\n• 鹿特丹应用科学大学本科通用标准 IELTS Academic 6.0，申请 WdKA 需另过艺术审核。\n注意 · 只收考点 IELTS Academic、TOEFL iBT 或 Cambridge，不接受线上版。\n• 全英语教学可凭注明授课语言的文凭及成绩单申请豁免。\n\n【文书与视频】\n• 填写个人动机问卷。\n• 入围后匹配面试，讨论作品与目标，约 3–4 周通知结果。\n• 表内四问：选专业理由、毕业后规划、启发你的创作者或展览、选择 WdKA 的理由与期待。\n• 双学位另答艺术与学术结合的价值。\n\n【推荐信】艺术初选仅列作品集和动机问卷，未列推荐信。\n\n【申请费】€0，WdKA 本科 FAQ 明确无需交 registration fee。\n\n【申请材料与流程】\n• 只能选 1 个艺术与设计方向。\n• Studielink 注册后在个人系统上传作品和动机问卷。\n• 中国学历需附原件、成绩单和宣誓译员认证的英/荷译本。\n注意 · 只在个人系统提交，不接受邮件作品集。\n• 应届学生可交当前成绩单及校方预计毕业证明。\n• 学历、成绩单及英语证明可在艺术审核后补，收到通过通知时须立即上传。",
+      "portfolio": [
+        "10–25 件",
+        "PDF 或 PPT"
+      ],
+      "language": [
+        "IELTS 6"
+      ],
+      "fees": [
+        "免申请费"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "antwerp-ba",
+      "name": "Antwerp · Graphic Design BA",
+      "university": "安特卫普皇家艺术学院 · Antwerp Royal Academy of Fine Arts",
+      "program": "Graphic Design",
+      "region": [
+        "比利时"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://ap-arts.be/en/education/graphic-design/register#Bachelor",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-05-26T20:00+08:00",
+          "title": "注册缴费"
+        },
+        {
+          "id": "2",
+          "date": "2027-06-02T20:00+08:00",
+          "title": "作品集"
+        }
+      ],
+      "notes": "仅一轮，2026/12/15 开放。\n北京时间 2027/5/26 20:00 前注册缴费，6/2 20:00 前交作品。比利时当地均为 14:00。\n6月14日当周通知初选。7月5日至7日艺考，可线上参加，第二方向另加7月8日至9日。7月12日至16日出结果。",
+      "details": "【作品集】\n• 预选交 1 份 ≤50 MB 的 PDF，合并 CV、动机信、文化灵感报告及自选作品（自主、课堂或委托均可）。\n• 不审外链；文件名 firstname_surname_portfolio.pdf。\n• 每个方向仅可上传一次，确认提示为 Uploading completed。\n\n【语言与考试】\n• 英授 B2：考点 IELTS Academic ≥6.5，单项均≥6.0；考点 TOEFL iBT 2026/1/21 起 ≥4.5，此前 ≥80。\n• 亦接受 ITACE B2、Cambridge B2 First；不认雅思线上或托福家考。\n• 荷授须荷兰语 B2。\n• PTE Academic ≥59；证书须为近两年。\n• 英语授课中学或高等教育文凭也可证明英语能力。\n\n【文书与视频】\n• 动机信 300–500 词，分别说明选择艺术、专业及学校的原因。\n• 文化灵感报告 ≤500 词，选 3 个近期活动或艺术家，各附 1 图并说明与平面设计的关系。\n• 平面方向免 Reel。\n\n【推荐信】2027 预选四项材料未列推荐信。\n\n【申请费】艺考首个方向 €30，每增一个方向 €15，不退。\n\n【申请材料与流程】\n• 中学毕业文凭及等效资格证明，中文文凭按 AP 要求附荷兰语宣誓译本。\n• CV 1 页 A4，注明姓名、联系方式、教育、项目、个人兴趣。",
+      "portfolio": [
+        "合并 PDF ≤50 MB"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "首方向€30",
+        "每增€15"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "antwerp-ma",
+      "name": "Antwerp · Graphic Design MA",
+      "university": "安特卫普皇家艺术学院 · Antwerp Royal Academy of Fine Arts",
+      "program": "Graphic Design",
+      "region": [
+        "比利时"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://ap-arts.be/en/education/graphic-design/register#Master",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-23T21:00+08:00",
+          "title": "注册缴费"
+        },
+        {
+          "id": "2",
+          "date": "2027-03-30T20:00+08:00",
+          "title": "作品集"
+        }
+      ],
+      "notes": "仅一轮，2026/12/15 开放。\n北京时间 2027/3/23 21:00 前注册缴费，3/30 20:00 前交作品。比利时当地均为 14:00。\n4月26日当周发通知，4月27日至5月5日线上面试，5月11日起出结果。",
+      "details": "【作品集】\n• 四部分合成单份 PDF ≤50 MB，文件名 firstname_lastname_portfolio.pdf。\n注意 · 不得依赖网站、网盘链接；仅可上传一次。\n• 呈现近年研究与方法、草图到成品的演变，标注日期、材料、展地及合作职责。\n\n【语言与考试】\n• 英授 B2：考点 IELTS Academic ≥6.5，单项均≥6.0；考点 TOEFL iBT 2026/1/21 起 ≥4.5，此前 ≥80。\n• 亦接受 ITACE B2、Cambridge B2 First；不认雅思线上或托福家考。\n• 荷授须荷兰语 B2。\n• PTE Academic ≥59；证书须为近两年。\n• 英语授课中学或高等教育文凭也可证明英语能力。\n\n【文书与视频】\n• 个人动机 ≤500 词，硕士项目提案约 1 页 A4，可附图，解释研究、预期产出、创作重点和实现路径。\n• 平面方向免 Reel。\n\n【推荐信】2027 预选四项材料未列推荐信。\n\n【申请费】€30，注册时缴纳，不退。\n\n【申请材料与流程】\n• 预选：1 页 A4 简历、个人动机、硕士项目计划与作品集。\n• 另备本科证书、成绩单译本、护照供资格审核。\n• 境外学历须做等效审核，评委决定直入硕士、预备课程或桥梁课程。",
+      "portfolio": [
+        "合并 PDF ≤50 MB",
+        "限传一次"
+      ],
+      "language": [
+        "考点 IELTS 6.5",
+        "单项 6"
+      ],
+      "fees": [
+        "€30"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "kask-ba",
+      "name": "KASK · Graphic Design BA",
+      "university": "根特艺术学院 KASK（待确认） · KASK School of Arts Gent",
+      "program": "候选 · Graphic Design",
+      "region": [
+        "比利时"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://schoolofartsgent.be/en/study/courses/graphic-design/enrolment-bachelor-graphic-design/admission-test-graphic-design",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-06-24",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-08-19",
+          "title": "第二轮申请"
+        }
+      ],
+      "notes": "首轮艺考报名截止 2027年6月24日，6月30日至7月2日考试。次轮报名截止8月19日，8月25日至27日考试。首日 09:00 到根特 Campus Bijloke，须全程参加。",
+      "details": "【作品集】\n• 自选作品夹可含自主、课堂和委托项目，覆盖绘画、摄影、草图、立体作品记录、平面与文字。\n• 另备他人作品灵感集（可用 A4 图册、书、海报等实物）。\n• 自有作品很少亦可应考，准备文件带到面谈。\n\n【语言与考试】\n• 荷兰语授课，接受 ITNA B2 等。\n• 艺术选拔含笔试、动机面谈、实作。\n\n【文书与视频】\n• 校内一对一面谈，说明对艺术教育和所选专业的动机。\n• 书面动机限 1 页 A4，说明择校和择专业理由。\n• 笔试考词语及专名释义、文本摘要、短评。\n• 首日两项实作考观察造型、空间比例及文本转图像，带颜料和绘画工具，当日提交。\n\n【推荐信】\n• 艺考面谈准备文件未列推荐信。\n• 需备本人作品和他人作品灵感集。\n\n【申请费】€10，KASK 平面设计本科现行 WebReg 艺考报名费。\n\n【申请材料与流程】\n• 比利时 OK4 或同等高中学历、语言证明，非荷法德英语材料须宣誓翻译；webreg.hogent.be 注册。\n• 面谈带近期证件照、简历、书面动机、作品集、灵感集。\n• WebReg 上传身份证件正反面及已取得的中学文凭，缴费后完成提交，查收系统回信。\n• KASK 与 LUCA 是不同院校；旧个案标题与正文不一致，本行仅列 KASK 本科。",
+      "portfolio": [
+        "自选作品夹+灵感集"
+      ],
+      "language": [
+        "荷兰语 B2"
+      ],
+      "fees": [
+        "€10"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "luca-exchange",
+      "name": "LUCA Ghent · 交换",
+      "university": "卢卡艺术学院 LUCA · Ghent · LUCA School of Arts, Ghent",
+      "program": "Graphic Design · Exchange (BA / MA Visual Arts)",
+      "region": [
+        "比利时"
+      ],
+      "degree": [
+        "交换"
+      ],
+      "url": "https://www.luca-arts.be/en/luca-int-exchange-students-application",
+      "events": [],
+      "notes": "2027 年交换申请截止日尚未核实。官网列秋季及全年4月1日、春季10月1日，未标年份。BA2 和 BA3 可申请一学期或全年，MA 仅第一学期。",
+      "details": "【作品集】\n• 首选单份 PDF ≤10 MB，可在文档内附网站或 Vimeo。\n• WeTransfer 只接受永久链接；跨方向须充分证明专业能力。\n\n【语言与考试】英语授课，30–60 ECTS。\n\n【文书与视频】PDF 动机信，简要说明到 LUCA 交换的原因。\n\n【推荐信】须本校国际处提名，现行附件清单未另列个人推荐信。\n\n【申请费】Erasmus+ 交换项目免 LUCA 申请审核费。\n\n【申请材料与流程】\n• 须有有效校际协议。\n• 上传本校国际处提名证明（注明方向、层级及学期）、作品集、动机信、证件 PDF、学生卡照片 JPG、往年成绩单及英译 PDF、CV PDF；特殊需求另附证明。",
+      "portfolio": [
+        "优先 PDF ≤10 MB"
+      ],
+      "language": [
+        "英语授课"
+      ],
+      "fees": [
+        "Erasmus+免审核费"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "luca-gd",
+      "name": "LUCA Ghent · Graphic Design",
+      "university": "卢卡艺术学院 LUCA · Ghent · LUCA School of Arts, Ghent",
+      "program": "Graphic Design",
+      "region": [
+        "比利时"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://www.luca-arts.be/nl/artistieke-toelatingsproef-grafisch-ontwerp-gent",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-02T18:00+08:00",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-06-01T17:00+08:00",
+          "title": "第二轮申请"
+        },
+        {
+          "id": "5",
+          "date": "2027-08-24T17:00+08:00",
+          "title": "第三轮申请"
+        },
+        {
+          "id": "6",
+          "date": "2027-09-09T17:00+08:00",
+          "title": "第四轮申请"
+        }
+      ],
+      "notes": "按校区时间折算，北京 03/02 18:00、06/01 17:00、08/24 17:00、09/09 17:00 交艺考材料\n无申根居留的非 EEA 申请人须另办学历申请，建议 2027年3月1日前提交，最迟5月1日。每方向每年限考一次。\n艺考材料 11:00 截止，校内面试 09:00 开始。3月2日交对应3月20日面试，6月1日交对应6月29日，8月24日交对应9月3日，9月9日交对应9月14日。",
+      "details": "【作品集】\n• 2027 命题：艺术品、建筑、平面设计师、电影各 3 例，另加 1 款字体、1 个网站；创作者须不同。\n• 合成 PDF，逐项说明理由，尽量标作者、题名和出处。\n• 视频可附 Vimeo。\n\n【语言与考试】\n• 荷兰语 B2，可用 ITNA 或 CNaVT STRT/EDUP 等。\n• 线上作业完整后方邀现场面谈，面谈最长 20 分钟。\n\n【文书与视频】平台内最多 500 词说明选择方向与校区的理由；到场另选书或海报带入面试。\n\n【推荐信】平面设计线上艺考任务未列推荐信，学历资格审核另行办理。\n\n【申请费】\n• 学历审核 €50/人/学年，多专业只收一次，不退。\n• 须在提交后 30 天内且艺考报名截止前付清，否则取消。\n• 符合资格的弗兰德或荷兰文凭、特定比利时保护身份可豁免。\n• 校方另列艺术测试本身免费。\n\n【申请材料与流程】\n• 本科资格审核及艺术入学考试均须通过。\n• 高中毕业证、成绩单认证件及译本、荷兰语证明、护照或身份证。\n• 中国大陆申请人注意 APS，校方说明初次申请不需交，录取后按适用情况办理。",
+      "portfolio": [
+        "四类各3例+命题"
+      ],
+      "language": [
+        "荷兰语 B2"
+      ],
+      "fees": [
+        "学历审核€50"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "hfbk-ba",
+      "name": "HFBK · Graphic Art BA",
+      "university": "德国汉堡美术大学 · University of Fine Arts Hamburg (HFBK)",
+      "program": "Graphic Art/ Photography",
+      "region": [
+        "德国"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://hfbk-hamburg.de/en/information/prospective-students/apply/application-bachelor-fine-arts",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-05T23:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "北京 03/05 23:00 截止\n2027 年 2 月 4 日开放，3 月 5 日德国时间 16:00 截止。\n最迟 4 月底在 HISinOne 查结果。平面/摄影咨询 1 月 11、14、18 日均为德国时间 13:00 线上，专项摄影集单约 Tobias Zielony。",
+      "details": "【作品集】\n• 近两年电子作品，可交绘画、摄影、影像、表演记录等。\n注意 · 上限 8GB，不审外链、不收实体和邮件。\n• 若数字初审无法定论，通常 4 月中下旬受邀带实体原作参加短面试。\n\n【语言与考试】\n• 德语 TestDaF 各项 TDN 4 或 DSH-2 等。\n• 亦接受至 A2 的课程出勤证明（约360课时），须在前两学期继续学习并向校方提交证明。\n• 另有艺术能力考试。\n• 如截止时仍在修语言课程须在作品材料中说明。\n• A2 路径入学后应继续至少半级的语言课程并提交结业证明。\n\n【文书与视频】可提交视频、影片及表演记录，须直接上传；勿套用硕士项目计划要求。\n\n【推荐信】本科公开上传清单未列推荐信，艺术作品与学历材料分开准备。\n\n【申请材料与流程】\n• HISinOne 注册后按上传链接交材料，德或英 CV、学历证明、德语证明合并 PDF，非德英语学历材料附认证翻译。",
+      "portfolio": [
+        "近两年作品≤8GB"
+      ],
+      "language": [
+        "TestDaF 各项4或DSH-2"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "hfbk-ma",
+      "name": "HFBK · Design / Graphics MA",
+      "university": "德国汉堡美术大学 · University of Fine Arts Hamburg (HFBK)",
+      "program": "Design, Film, Graphics / Typography / Photography",
+      "region": [
+        "德国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://hfbk-hamburg.de/en/information/prospective-students/apply/application-master-fine-arts",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-05T23:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "北京 03/05 23:00 截止\n2027 年 2 月 4 日开放，3 月 5 日德国时间 16:00 截止。\n如数字初审不能定论，通常 5 月中下旬受邀带实体原作参加短面试。最迟 6 月中旬出结果。设计咨询 1 月 6 日 10:00、12 日 13:30；平面/摄影 11、14、18 日 13:00 线上。",
+      "details": "【作品集】\n• 近两年数字作品，体现独立艺术立场，按 HISinOne 提供的链接上传。\n注意 · 上限 8GB，不审外部平台链接，不收纸本、邮件和逾期补件。\n\n【语言与考试】\n• 该硕士无需提交德语能力证明，校方强烈建议具备德语基础以参加研讨、讲座、工作坊和个别指导。\n• 须通过艺术能力评审。\n\n【文书与视频】\n• 设计、电影、平面艺术/摄影须交 3–5 页 A4 的拟开展项目草案。\n• Design 另交自由格式动机信。\n\n【推荐信】校方硕士上传清单未列推荐信，注意方向专属附加要求。\n\n【申请材料与流程】\n• 艺术相关学历证明、作品及项目计划，按网申要求整理材料。\n• 德文或英文 CV、学历证明及计划材料合并单份 PDF。\n• 申请截止后六个月内能取得学位者可申请，须在开学前补学位证明。\n• 通常要求大学学位 240 ECTS，非德语或英语的学历文件应附认证译本。",
+      "portfolio": [
+        "近两年数字作品"
+      ],
+      "language": [
+        "免德语证明"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "udk",
+      "name": "UdK · Visual Communication",
+      "university": "柏林艺术大学 · Universität der Künste Berlin",
+      "program": "Visual Communication",
+      "region": [
+        "德国"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.udk-berlin.de/en/application/applicationguide/visual-communication-master/",
+      "events": [],
+      "notes": "2027 年冬季学期日期尚未核实。官网只列常规网申期1月15日至2月15日，作品集提交期2月1日至3月15日，未标年份。",
+      "details": "【作品集】\n• Bemus 最多 3 个文件、合计 350MB。\n• PDF ≤50MB，视频最多两段，每段 ≤3 分钟且 ≤150MB，MP4/MOV/M4V。\n• 文件标注顺序：姓、名、申请编号、VK Master、portfolio。\n• 作品应体现所选方向的概念能力；入围后须演示部分作品，时间及流程邮件通知。\n\n【语言与考试】德语 C1，可先以 B2 申请。\n\n【文书与视频】另附拟在硕士阶段开展的艺术或设计项目说明，A4 一页 PDF。\n\n【推荐信】视觉传达硕士申请清单未列推荐信。\n\n【申请费】€30，境外转账费用另计\n\n【申请材料与流程】\n• CV、学位、成绩单、适用时 uni-assist VPD、语言和缴费证明，每份 PDF ≤5MB。\n• 180/210 ECTS 录取后需补学分。\n• 申请时即须在平面、插画、信息设计、广告、空间/展陈、新媒体六方向中选择。\n• Bemus 使用 my.udk 申请账号登录。\n• 中国学历申请人应提前联系 APS 核实审核流程。",
+      "portfolio": [
+        "≤3个文件",
+        "共≤350MB"
+      ],
+      "language": [
+        "德语 C1",
+        "可先 B2"
+      ],
+      "fees": [
+        "€30"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "basel-dce",
+      "name": "Basel · Digital Communication",
+      "university": "瑞士巴塞尔艺术与设计学院 · Basel Academy of Art and Design FHNW",
+      "program": "Digital Communication Environments",
+      "region": [
+        "瑞士"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.fhnw.ch/en/art-design/degree-programmes/offerings/programmes/digital-communication-environments-ma",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-15T19:00+08:00",
+          "title": "上传材料"
+        }
+      ],
+      "notes": "按瑞士 3/15 中午 12:00 折算，北京时间 2027/03/15 19:00 前上传首阶段材料。\n3/30 起通知初筛，4/5–22 面试约 30 分钟，展示作品并讲解动机、背景和职业规划。4/30 出结果。\n5/10 前交有约束力的入学确认表。候补最迟 9 月初出结果，9/20 开学。",
+      "details": "【作品集】\n• 首阶段上传作品集，第二阶段面试展示作品。\n• PDF 20–40 页，展示既往艺术与设计实践。\n\n【语言与考试】英语 B2 或同等水平。\n\n【文书与视频】\n• 动机信 PDF 1–2 页，文字样本 PDF 至少 5 页 A4，可用本科论文、研究报告或课程作业，接受英语、德语、法语或意大利语。\n\n【推荐信】2027 适性考核第一阶段五项材料清单未列推荐信。\n\n【申请费】CHF 200，含评审和注册\n\n【申请材料与流程】\n• 设计相关本科或同等学历，网申提交 PDF 证明，先缴费。\n• 附表格式 CV。\n• 考核咨询 admission.MA-digitalcom.hgk@fhnw.ch。\n• 未通过的决定通过 IncaMail 发送。\n• 入学确认表可发至 admission.MA.hgk@fhnw.ch。",
+      "portfolio": [
+        "PDF 20–40 页"
+      ],
+      "language": [
+        "英语 B2"
+      ],
+      "fees": [
+        "CHF 200"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "zhdk-vc",
+      "name": "ZHdK · Visual Communication",
+      "university": "苏黎世艺术大学 · Zürcher Hochschule der Künste (ZHdK)",
+      "program": "Visual Communication",
+      "region": [
+        "瑞士"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/registration-design-ma-2857",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-01",
+          "title": "申请并缴费"
+        }
+      ],
+      "notes": "2027/03/01 前交申请、作品集并缴费。4/1 通知初筛，4/12–23 面试，5/3 公布结果。",
+      "details": "【作品集】\n• 视觉传达可选数字 PDF 或实体作品集，纸本须按官网时限寄送至 MA Design 秘书处。\n注意 · 数字版单份 PDF ≤10MB，不收 ZIP。\n• 可在 PDF 内附免密、无过期时间的云盘链接，列明本人深度参与的课程、职业、研究或理论项目。\n\n【语言与考试】\n• 视觉传达需同时证明德语与英语，可分别提交 CEFR B2 证书，或以相应语言授课及考试的大学学位等替代。\n• 可有条件录取，最迟第二学期末补齐（StO §6）。\n\n【文书与视频】\n• 动机信 ≤1 页 A4，无设计学历者可 ≤2 页并说明职业与教育经历。\n• 拒收 AI 生成的动机信；其他材料使用 AI 必须申报。\n• 研究构想 ≤2 页 A4，明确研究兴趣、现状、方法、文献和相似项目，可附草图或照片。\n\n【推荐信】1（雇主或学校出具，非联系人信息）\n\n【申请费】注册 CHF 100，入围复试后按邮件再缴 CHF 200，共 CHF 300。\n\n【申请材料与流程】\n• SWITCH edu-ID 注册，提交资料、作品集和正式推荐信，缴费后申请方生效。\n• 适性面试最长 45 分钟，默认 Toni 校区，可联系 Gloria Bilz 申请视频面试。\n注意 · 另交护照或双面身份证 PDF、表格式 CV、本人近期正面 JPG 证件照，至少 320×400 像素，面部约占画面 2/3，不收证件截图。",
+      "portfolio": [
+        "PDF ≤10 MB",
+        "或寄实体"
+      ],
+      "language": [
+        "德语 B2",
+        "英语 B2"
+      ],
+      "fees": [
+        "CHF 100",
+        "复试加 200"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "ecal",
+      "name": "ECAL · Type Design",
+      "university": "洛桑州立艺术学院 · École cantonale d'art de Lausanne (ECAL)",
+      "program": "Type Design",
+      "region": [
+        "瑞士"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://ecal.ch/en/admissions/master/requirements-portfolio/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-22",
+          "title": "申请"
+        }
+      ],
+      "notes": "外国学历申请人须在 2027年3月1日前将学位、成绩单和 CV 发至 inscription@ecal.ch 申请等效评估。常规申请截止为3月22日。\nASD-M 须在3月1日前完成网上登记并缴 CHF 150。跨专业且有字体设计经验者提前联系。4月28日至5月4日面试，9月21日开学。",
+      "details": "【作品集】\n• 近期代表作，动态作品仅接受 Vimeo。\n• 团队项目不可占主体，注明本人角色。\n\n【语言与考试】\n• 硕士需流利英语，入学考核由评审检验语言能力。\n• FAQ 的法语 B2 要求适用于预科和本科，硕士未列统一雅思分数。\n\n【文书与视频】自我介绍及动机信、简短硕士项目构想。\n\n【推荐信】\n• 常规申请清单未列。\n• 无本科学位走 ASD-M 须交工作或艺术实践推荐信，未指定封数。\n\n【申请费】CHF 150，不退\n\n【申请材料与流程】\n• 视觉传达本科或同等资格。\n• CV、护照、学位证、学位附录及成绩单。\n• 中文材料需认证翻译。\n• ASD-M 无本科学位通道：申请时至少25岁，相关职业或艺术实践至少7年，附推荐信和项目作品证明。",
+      "portfolio": [
+        "动态限 Vimeo"
+      ],
+      "language": [
+        "面试评估"
+      ],
+      "fees": [
+        "CHF 150"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "polimi",
+      "name": "Polimi · Communication Design",
+      "university": "米兰理工大学 · Politecnico di Milano",
+      "program": "Communication Design",
+      "region": [
+        "意大利"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines",
+      "events": [
+        {
+          "id": "1",
+          "date": "2026-12-01",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-01-29T06:59+08:00",
+          "title": "第二轮申请"
+        }
+      ],
+      "notes": "北京 01/29 06:59 截止\n海外学历设计类常规申请截止 2027年1月28日 23:59（CET）。2026年12月1日为早鸟截止日。\n2027年3月1日至18日加轮仅限 EEA 或符合条件的意大利居留者。常规批于 2026年10月1日开放，预计 2027年5月底前出结果。",
+      "details": "【作品集】\n• 设计作品集 ≤20MB，上传至网申 Master of Science programme(s) selection 栏，不寄纸本。\n• 逐项标注年份、作者/团队、本人角色、技能贡献、学校/公司及导师、设计任务与目标。\n• 外链不审，网站或影片须把图片及内容直接编入文件。\n• 非项目型本科需提交毕业论文摘要或实习/工作坊证明等。\n\n【语言与考试】\n• 英语 IELTS ≥6.0。\n• 接受 IELTS A/G。\n• TOEFL iBT（含 Home）2026-01-21 前 ≥78，新制 ≥4.5；PTE Academic ≥59。\n• 至少 3 年本科且学校证明 ≥75% 课程英语授课可申请免考。\n• 语言证书可在申请截止后补。\n\n【文书与视频】每个专业分别写动机信，每封 ≤2 页，两个志愿合为一份 PDF。\n\n【推荐信】\n• 1（在任或曾任教授，附机构联系方式）\n• 已毕业多年且无法联系教授者可尝试经理或雇主推荐。\n\n【申请费】早鸟 €50，12 月 2 日起 €150\n\n【申请材料与流程】\n• 学历证明、成绩单、GPA 证明、课程描述、CV ≤2 页、教授推荐信，学术文件需按校方认可语言提交。\n• 学校正式 GPA 文件须含均分和最低及格标准，成绩单如已有这两项可替代。\n• 用原件扫描 PDF，不扫复印件，文件名避开变音和特殊符号。\n• 缴费后不可改换或追加申请文件。\n• 中国本科须提交学士学位证，申请最低 GPA 80%，无校方另行标注时按 3.0/4.0 等同。",
+      "portfolio": [
+        "≤20 MB"
+      ],
+      "language": [
+        "IELTS 6"
+      ],
+      "fees": [
+        "早鸟€50",
+        "12月2日起€150"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "eka",
+      "name": "EKA · Graphic Design",
+      "university": "爱沙尼亚美术学院 · Estonian Academy of Arts",
+      "program": "Graphic Design",
+      "region": [
+        "爱沙尼亚"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.artun.ee/en/curricula/ma-gd/admissions/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-01T21:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "北京 03/01 21:00 截止\n2027年2月1日开放，3月1日 15:00（EET）截止。3月16日至17日 Zoom 面试。\n1月21日 17:00（EET）线上说明会须在1月20日 15:00（EET）前报名，链接会前数小时邮件发送。3月30日前公布结果，4月6日前接受，4月30日前签回合同，5月3日前缴首学期学费。",
+      "details": "【作品集】\n• PDF ≤60MB，10–15 个项目，每项 4–6 图及 50 词说明。\n• 视频以静帧和外链展示。\n• 可含委托、自主、在研或跨界项目。\n• 评审关注形式与内容关系、完成品质、商业委托和自主创作的搭配、叙述是否清楚。\n\n【语言与考试】\n• IELTS ≥5.5，单项 ≥5.5，截止前须到齐。\n• TOEFL iBT 旧制 ≥72、新制 ≥4.0，PTE Academic ≥59，Cambridge ≥160。\n• 语言证书签发后两年有效。\n\n【文书与视频】\n• 排版 PDF 回答 5 题：背景、设计影响、选课动机、拓展设计观、拟研究项目，上限分别为 600/1000/1000/800/1000 字符。\n\n【推荐信】国际申请清单未单列推荐信，需按专业上传问答及作品。\n\n【申请费】€100\n\n【申请材料与流程】\n• DreamApply、缴费证明、护照、学位证和成绩单、认证译文（英/爱沙尼亚语）、CV ≤2 页 PDF。\n• 面试前数日邮件通知，围绕学习动机、课程期待及既往项目展开，需能独立论证设计选择。\n• DreamApply 查反馈。\n• 中国学历另交毕业证及英文译本、CSSD 学位与成绩单两份英文验证报告，无需寄纸质版。\n• 应届生缺最终材料时交现有成绩及学校书面确认，最迟 6 月 30 日出具最终学历文件。",
+      "portfolio": [
+        "10–15项",
+        "≤60MB"
+      ],
+      "language": [
+        "IELTS 5.5",
+        "留意单项"
+      ],
+      "fees": [
+        "€100"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "aalto",
+      "name": "Aalto · Visual Communication",
+      "university": "阿尔托大学 · Aalto University",
+      "program": "Visual Communication Design",
+      "region": [
+        "芬兰"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.aalto.fi/en/study-options/visual-communication-design-master-of-arts-art-and-design",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-06T05:59+08:00",
+          "title": "申请表"
+        },
+        {
+          "id": "2",
+          "date": "2027-01-13T05:59+08:00",
+          "title": "全部附件"
+        }
+      ],
+      "notes": "北京时间 2027/01/06 05:59 前交申请表，01/13 05:59 前交齐附件（芬兰 1/5、1/12 23:59）。\n3/12 前通知初评。若须补认证材料，3/30–4/4 获录取者 5/13 前交，4/5–6/14 获录取者 8/17 前交。",
+      "details": "【作品集】\n• PDF ≤15页、≤1 GB；说明项目背景、过程及合作分工；视频用链接。\n• Portfolio-surname-firstname.pdf\n• 预作业必须全新创作，不能用现成作品。\n• 选择当下认为紧迫的主题进行可视化，可用事实或虚构、字体或图像、静态或动态；另存独立英文 PDF。\n\n【语言与考试】\n• IELTS Academic 6.5，写作6.0；可按官网列明学历证明英语。\n• 接受 IELTS Online、UKVI Academic 和单项重考。\n• TOEFL iBT 2026/1/21 起总分≥4.5且每项≥4，旧制92、写作22；PTE Academic 68、写作61。\n\n【文书与视频】\n• Designer Statement 说明实践、关注的问题和发展方向；另交英文预作业 PDF ≤1 GB，命名 Preliminary_Assignment-lastname.firstname.pdf。\n• 设计师陈述需谈具体实践方式、希望改变之处、可能的论文主题，可联系信息设计、视觉叙事或字体方向。\n\n【推荐信】VCD 清单未单列，校方要求不交未被要求的推荐信。\n\n【申请费】非欧盟/欧洲经济区/瑞士申请者通常 €100，豁免按身份审核\n\n【申请材料与流程】\n• 学位证、成绩单、认证翻译、护照、语言证明、英文 CV（含展览/出版/奖项）、适用时减免证明。\n• 中国大陆本科：初申上传原件扫描 PDF。\n• 获条件录取后按中国专项要求提交英文 CSSD 成绩认证，包括学位在读者；接收地址 admissions@aalto.fi。",
+      "portfolio": [
+        "PDF ≤15 页",
+        "≤1 GB",
+        "另有预作业"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "写作 6"
+      ],
+      "fees": [
+        "通常 €100",
+        "按身份核免"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "lab",
+      "name": "LAB · Innovation + Design",
+      "university": "拉赫提设计学院 · Lahti Institute of Design",
+      "program": "候选 · Innovation + Design · Lahti",
+      "region": [
+        "芬兰"
+      ],
+      "degree": [
+        "本科"
+      ],
+      "url": "https://lab.fi/en/studies/admission/joint-application-guide/entrance-examinations-and-sat-minimums/bachelors-entrance-examinations",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-15",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-02-28",
+          "title": "第二轮申请"
+        },
+        {
+          "id": "5",
+          "date": "2027-03-31",
+          "title": "第三轮申请"
+        },
+        {
+          "id": "6",
+          "date": "2027-04-30",
+          "title": "第四轮申请"
+        }
+      ],
+      "notes": "滚动评审，2027年1月15日、2月28日、3月31日、4月30日各审一批。须在所选批次前交齐申请及附件，满位可提前关闭。面试按邮件要求。最晚7月13日确认入学并缴清学费。",
+      "details": "【作品集】2027 招生页为成绩初筛和视频面试，未单列传统作品集。\n\n【语言与考试】\n• 通过通用成绩与资格门槛后，受邀录制视频。\n• IELTS Academic 总分、写作、口语均≥6，接受单项重考。\n• TOEFL 新制总分、写作、口语均≥4，旧制80、写作口语各22，接受 MyBest。\n• 成绩有效期两年。\n\n【文书与视频】自录面试，题目、技术规格和交件日随邀请发出。\n\n【推荐信】滚动录取及视频选拔说明未列推荐信。\n\n【申请费】非欧盟/欧洲经济区/瑞士申请者通常 €100，豁免按身份审核\n\n【申请材料与流程】\n• 高中阶段毕业及成绩材料，按 LAB Rolling Admission 资格清单提交。\n• 另可走符合资格的 SAT/ACT 通道：SAT 读写、数学各550；ACT 英语与阅读、数学各25；须遵守成绩直送与考试日期规则。",
+      "portfolio": [
+        "未列传统作品集"
+      ],
+      "language": [
+        "IELTS 6",
+        "留意单项"
+      ],
+      "fees": [
+        "通常 €100"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "uniarts",
+      "name": "Uniarts Helsinki · Fine Arts",
+      "university": "赫尔辛基艺术大学 · Uniarts Helsinki",
+      "program": "候选 · Fine Arts MFA",
+      "region": [
+        "芬兰"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.uniarts.fi/en/guides/apply-to-masters-programme-in-fine-arts/",
+      "events": [],
+      "notes": "本项目不按秋季常规批招生。2026年8月申请对应 2027年1月入学。下次申请在 2027年8月，不能作为 2027 秋入学截止日。",
+      "details": "【作品集】\n• 上轮参考：本人作品，说明生成式 AI 的参与环节。\n• 上轮最多8件近期作品，标名称、尺寸、技法等。\n• 另可交1个媒体样本，≤5分钟、≤500MB，MP3/MP4，命名 Lastname-Firstname-Mediafile。\n\n【语言与考试】\n• 上轮接受芬兰语、瑞典语或英语申请材料。\n• 英语途径：IELTS Academic 6.5、TOEFL iBT 4.5（旧92）或 PTE Academic 62，成绩两年内有效。\n\n【文书与视频】\n• 说明选择赫尔辛基美术学院 MFA 的理由，使用自己的文字。\n• 动机信≤3000字符含空格。\n\n【推荐信】\n• 上轮三项专业材料未列推荐信。\n• 下轮待新版指南。\n\n【申请费】非欧盟/欧洲经济区/瑞士申请者通常 €100，豁免按身份审核\n\n【申请材料与流程】\n• 相关本科或可在学位授予国升读同层级研究生的学历。\n• 上轮动机信含学习计划、CV及作品合成一个 PDF ≤100MB，命名 Lastname-Firstname-applicationmaterials。",
+      "portfolio": [
+        "上轮≤8件"
+      ],
+      "language": [
+        "上轮 IELTS 6.5"
+      ],
+      "fees": [
+        "通常 €100"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "lapland",
+      "name": "Lapland · Sustainable Art",
+      "university": "拉普兰大学 · University of Lapland",
+      "program": "候选 · Sustainable Art and Design",
+      "region": [
+        "芬兰"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://ulapland.fi/en/study-with-us/apply-for-masters-programmes/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-21T21:00+08:00",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "2",
+          "date": "2027-01-28T21:00+08:00",
+          "title": "首轮另交材料"
+        }
+      ],
+      "notes": "北京 01/21 21:00、01/28 21:00 截止\n芬兰联申从 2027年1月7日开放至1月21日 15:00，附件截止1月28日 15:00，均为 UTC+2。\n条件录取后交认证材料。申请期结束前已毕业者须在5月28日、之后毕业者在7月30日 15:00（UTC+3）前提交。专项附件格式以 Studyinfo 为准。",
+      "details": "【作品集】校级联申页面未列规格，按 Studyinfo 专业附件清单核对。\n\n【语言与考试】\n• 所有人须证明英语能力，包括母语者。\n• IELTS Academic 6.5、各项≥6；TOEFL iBT 新制4.5、各项≥4，旧制92。\n• 可按指定学历证明。\n\n【文书与视频】核对 Studyinfo 项目专项作业。\n\n【推荐信】\n• 校级联申附件清单未列推荐信，Sustainable Art and Design 专项附件仍须按 Studyinfo 核实。\n\n【申请费】非欧盟/欧洲经济区/瑞士申请者通常 €100，豁免按身份审核\n\n【申请材料与流程】\n• Studyinfo 提交学历、成绩及英语证明；表单不能保存草稿。\n• 护照/身份证明、学历及成绩单、所需认证翻译。\n注意 · Studyinfo 上传，不接受邮件附件。\n• 在读附预计毕业时间。\n• 条件录取后，大陆学历交 CSSD 英文成绩认证，已毕业另交学位认证，可上传或经 CSSD 直送。",
+      "portfolio": [
+        "按 Studyinfo 附件"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "通常 €100"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "kth",
+      "name": "KTH · Interactive Media",
+      "university": "瑞典皇家理工大学 · KTH Royal Institute of Technology",
+      "program": "候选 · Interactive Media Technology",
+      "region": [
+        "瑞典"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.kth.se/en/studies/master/interactive-media-technology",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-15",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "2",
+          "date": "2027-02-01",
+          "title": "首轮另交材料"
+        }
+      ],
+      "notes": "2027年1月15日前提交申请并排好志愿，2月1日前交材料并缴费。4月1日公布结果。",
+      "details": "【作品集】申请清单侧重先修课证明，未列单独作品集。\n\n【语言与考试】\n• IELTS 6.5 或合规英语证明。\n• English 6/Level 2：IELTS 6.5、各项≥5.5；TOEFL 2026/1/21起总分4.5、各项≥4，旧制90、写作20。\n\n【文书与视频】\n• 英文动机信不足500词，每项目单独写明名称、背景、动机与规划。\n• 动机信页首注明项目，涵盖个人背景、课外活动、学术及职业发展的关联。\n\n【推荐信】\n• 2封，建议学术和工作各1，非英文附英译。\n注意 · 信中附完整联系方式；推荐人如自行提交须邮寄 University Admissions，写上学生姓名与申请号，不收邮件。\n\n【申请费】瑞典统申需缴费者 SEK 900 / 学期，多校合计一次\n\n【申请材料与流程】\n• 本科180 ECTS，须有编程和人机交互基础课；提交学历、成绩及项目要求表。\n• Summary sheet 必须在 KTH 指定链接单独填，不上传至瑞典统申平台。\n• 大陆本科统申：毕业生交中文毕业证、学位证及 CSSD 英文学历、学位认证；逐年成绩原件和官方翻译，校发英文或 CSSD 英文成绩单可免原文。\n• 在读交校方应届证明或 CSSD 在读报告；独立学院须已毕业。",
+      "portfolio": [
+        "未列独立作品集"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "统申 SEK 900（如适用）"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "konstfack",
+      "name": "Konstfack · Visual Communication",
+      "university": "瑞典国立艺术与设计学院 · Konstfack University of Arts, Crafts and Design",
+      "program": "候选 · Visual Communication",
+      "region": [
+        "瑞典"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.konstfack.se/en/Education/Masters-Degree-Programmes/Visual-Communication/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-15",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "2",
+          "date": "2027-02-01",
+          "title": "首轮另交材料"
+        }
+      ],
+      "notes": "2026年12月1日开放。2027年1月15日前完成统申并交校方作业，2月1日前交资格材料并缴费。",
+      "details": "【作品集】\n• PDF 第1页目录含约3cm缩略图、背景、分工、AI使用；2–9页自选作品，最多20张图或影片，影片以截图和标题表示，每页左上角署名。\n注意 · 英文 A4 横向 RGB，不得加密或强制全屏。\n• 影片另交 MOV/MP4/AVI，H.264、最高640×480，合计≤15分钟。\n• 单文件≤300MB，总计≤500MB。\n\n【语言与考试】\n• English 6/B 或 Level 2；2–3月可能面试。\n• English 6/Level 2：IELTS 6.5、各项≥5.5；TOEFL 2026/1/21起总分4.5、各项≥4，旧制90、写作20。\n\n【文书与视频】\n• 第10页意向信，提出硕士期间要探索的项目、问题或主题，鼓励配图。\n• 非英语/瑞典语作品加摘要。\n• 非英/瑞典语作品旁附英文摘要；二阶段面谈结合已交作业讨论创作态度与动机。\n\n【推荐信】视觉传达专业作业三部分未列推荐信。\n\n【申请费】瑞典统申需缴费者 SEK 900 / 学期，多校合计一次\n\n【申请材料与流程】\n• 艺术学士180学分或同等资格；统申交证明，校方另交作业。\n• 多项目须分别提交作业。\n• 大陆本科统申：毕业生交中文毕业证、学位证及 CSSD 英文学历、学位认证；逐年成绩原件和官方翻译，校发英文或 CSSD 英文成绩单可免原文。\n• 在读交校方应届证明或 CSSD 在读报告；独立学院须已毕业。",
+      "portfolio": [
+        "目录+作品+意向信"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "统申 SEK 900（如适用）"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "lund",
+      "name": "Lund · Industrial Design",
+      "university": "瑞典隆德大学 · Lund University",
+      "program": "候选 · Industrial Design",
+      "region": [
+        "瑞典"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.lunduniversity.lu.se/study/industrial-design-masters-programme-TAIDE?tabs1=nav-entrance_exam",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-15",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "2",
+          "date": "2027-02-02T06:59+08:00",
+          "title": "首轮另交材料"
+        }
+      ],
+      "notes": "按校区时间折算，北京 02/02 06:59 交作品集\n瑞典国际轮申请截止 2027年1月15日。作品集截止 2027年2月1日 23:59。",
+      "details": "【作品集】\n• 数字作品集≤5个项目，每项附项目概览模板；可加评审相关材料。\n• 按校方模板整理5个项目，逐项标年份、个人/合作及分工，呈现创作过程。\n注意 · 生成式AI须注明用途与贡献，不得充当虚构研究或原型的证明。\n\n【语言与考试】\n• English 6/Level 2：IELTS 6.5、各项≥5.5；TOEFL 2026/1/21起总分4.5、各项≥4，旧制90、写作20。\n\n【文书与视频】\n• 动机信随作品集提交。\n• 四题各≤250词：选校动机、实践及其演变、想探索的问题与重要性、期待获得的能力。\n\n【推荐信】工业设计的单份 PDF 材料清单未列推荐信。\n\n【申请费】瑞典统申需缴费者 SEK 900 / 学期，多校合计一次\n\n【申请材料与流程】\n• 学历、成绩、CV、作品集和项目概览。\n• 作品集、CV、动机信及选交内容合成单一 PDF ≤10 MB。\n• 附加材料≤3页A3；LTH 单独表单上传。\n• 大陆本科统申：毕业生交中文毕业证、学位证及 CSSD 英文学历、学位认证；逐年成绩原件和官方翻译，校发英文或 CSSD 英文成绩单可免原文。\n• 在读交校方应届证明或 CSSD 在读报告；独立学院须已毕业。",
+      "portfolio": [
+        "≤5项",
+        "概览模板"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "统申 SEK 900（如适用）"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "kkh",
+      "name": "KKH · Fine Art（暂定）",
+      "university": "瑞典皇家美术学院 · Royal Swedish Academy of Fine Arts",
+      "program": "候选 · Fine Art MFA · KKH",
+      "region": [
+        "瑞典"
+      ],
+      "degree": [
+        "待确认"
+      ],
+      "url": "https://kkh.se/en/education/masters-program-in-fine-arts/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-02T06:59+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "仅适用于 KKH，原校名归属待核。2027年1月20日开放，3月1日 23:59（CET）前须完成两步申请。第13周通知入围，4月15日线上面试，5月12日统申公布结果。",
+      "details": "【作品集】\n• 仅 KKH：6–8件，每件≤5图，JPG 单图≤7MB。\n• MOV/MP4/AVI ≤1080p、每部≤2GB，超过3分钟附30–60秒预告。\n• 音频 MP3，合作注明贡献。\n\n【语言与考试】按 KKH 具体申请轮核对。\n\n【文书与视频】KKH 英文个人创作说明按校方400–450词上限准备，阐述艺术方向，可结合送审作品。\n\n【推荐信】仅 KKH：校内作品门户要求作品样本及说明，未列推荐信。\n\n【申请费】KKH：非 EU/EEA/瑞士一般缴 SEK 900，按统申豁免规则。\n\n【申请材料与流程】\n• 美术学士或同等经验。\n• 统申先交成绩，再用8位申请号登录校方门户提交作品，两步均须完成。\n• 大陆本科统申：毕业生交中文毕业证、学位证及 CSSD 英文学历、学位认证；逐年成绩原件和官方翻译，校发英文或 CSSD 英文成绩单可免原文。\n• 在读交校方应届证明或 CSSD 在读报告；独立学院须已毕业。\n• 历史名称为 Royal Swedish Academy of Fine Arts，不能直接等同招生院校 Royal Institute of Art (KKH)。\n• 此链接仅供排查。",
+      "portfolio": [
+        "KKH 6–8件",
+        "每件≤5图"
+      ],
+      "language": [
+        "需查当季标准"
+      ],
+      "fees": [
+        "统申 SEK 900（如适用）"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "umea",
+      "name": "Umeå · Interaction Design",
+      "university": "于默奥大学 · Umeå University",
+      "program": "候选 · Interaction Design MFA",
+      "region": [
+        "瑞典"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.umu.se/en/umea-institute-of-design/education/programmes/masters-programme-in-interaction-design-/admission/",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-15",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "2",
+          "date": "2027-02-01",
+          "title": "首轮另交材料"
+        }
+      ],
+      "notes": "仅首轮。2027年1月15日结束前完成统申，2月1日结束前交作品和动机信，均按 CET。约20至30人进入面试，4月1日出结果。",
+      "details": "【作品集】\n• PDF 8–12件，通常每件1页，选1–2件展开3–4页；总≤20页、≤100 MB，建议20–50 MB。\n• 每件10–20词，标注分工和AI。\n• 每件注明内容、背景、设计能力，涉及 AI 时逐处说明用途。\n\n【语言与考试】\n• English B/6 或同等。\n• English 6/Level 2：IELTS 6.5、各项≥5.5；TOEFL 2026/1/21起总分4.5、各项≥4，旧制90、写作20。\n\n【文书与视频】单独动机信 PDF ≤2页 A4，说明攻读交互设计的驱动力。\n\n【推荐信】UID 独立提交的两份 PDF 未列推荐信。\n\n【申请费】瑞典统申需缴费者 SEK 900 / 学期，多校合计一次\n\n【申请材料与流程】\n• 本科180 ECTS，其中设计60 ECTS；保留8或9位申请号供后续上传。\n• 统申后在 UID 独立页面交两个 PDF，申请号须保留。\n• 大陆本科统申：毕业生交中文毕业证、学位证及 CSSD 英文学历、学位认证；逐年成绩原件和官方翻译，校发英文或 CSSD 英文成绩单可免原文。\n• 在读交校方应届证明或 CSSD 在读报告；独立学院须已毕业。",
+      "portfolio": [
+        "PDF 8–12件"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "统申 SEK 900（如适用）"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "hdk",
+      "name": "HDK-Valand · Design",
+      "university": "哥德堡大学 · 设计与工艺学院 · University of Gothenburg",
+      "program": "候选 · MFA Design · HDK-Valand",
+      "region": [
+        "瑞典"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.gu.se/en/study-in-gothenburg/apply-for-mfa-programme-in-design",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-01-15",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "2",
+          "date": "2027-02-01",
+          "title": "首轮另交材料"
+        }
+      ],
+      "notes": "2027年1月15日结束前完成统申及 SlideRoom 作品提交（CET），2月1日前交资格材料。4月1日出结果。应届生8月23日前补本科证明，8月30日开学。",
+      "details": "【作品集】\n• 1份 PDF ≤20页，可另加最多2个视频；展示过程、个人方向与表达能力，标明合作贡献和AI使用。\n• SlideRoom 提交后核对确认邮件；校方建议提前24小时上传。\n\n【语言与考试】\n• English 6 或同等，不豁免；英文申请。\n• English 6/Level 2：IELTS 6.5、各项≥5.5；TOEFL 2026/1/21起总分4.5、各项≥4，旧制90、写作20。\n\n【文书与视频】\n• 意向信 PDF ≤2页，逐一回应官网4问，以项目或文献为依据。\n• 四问分别为为何选 HDK-Valand、个人工作流及发展、情境与关系设计方法的帮助和挑战、想回应的社会问题。\n\n【推荐信】MFA Design 的 SlideRoom 三项清单未列推荐信。\n\n【申请费】瑞典统申需缴费者 SEK 900 / 学期，多校合计一次\n\n【申请材料与流程】\n• 本科证明、英语证明；专业和学术经历含空格≤3000字符。\n• 相关本科180学分或同等；以既往经验申请的证明须于1/15前提交，不可按2/1常规补件。\n• 大陆本科统申：毕业生交中文毕业证、学位证及 CSSD 英文学历、学位认证；逐年成绩原件和官方翻译，校发英文或 CSSD 英文成绩单可免原文。\n• 在读交校方应届证明或 CSSD 在读报告；独立学院须已毕业。",
+      "portfolio": [
+        "PDF ≤20页",
+        "可另加2视频"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "统申 SEK 900（如适用）"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "uib",
+      "name": "UiB · Visual Communication",
+      "university": "卑尔根国立艺术学院 · Bergen National Academy of Art",
+      "program": "候选 · UiB · Design / Visual Communication",
+      "region": [
+        "挪威"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.uib.no/en/faculty-of-fine-art-music-and-design/studies-at-the-faculty-of-fine-art-music-and-design/admissions-masters-programme-in-design",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-02-02T06:59+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "按校区时间折算，北京 02/02 06:59 截止\n2026年12月1日开放，2027年2月1日 23:59 截止收材料。2月26日通知初评，3月17日至19日在卑尔根设计系面试及考核，须通过邮件链接回复邀请。3月24日出结果，4月5日前接受。",
+      "details": "【作品集】\n• A3横版多页单一 PDF ≤250 MB，portfolio_surname_firstname.pdf；可附链接和视频，视频≤10分钟。\n• 视频、网站或应用须提供截图、简述及有效链接。\n\n【语言与考试】\n• 非英语母语者提交 UiB 认可考试；含面试。\n• IELTS Academic/Online 总分和各项均≥6.5；TOEFL 新制总分及各项≥4.5，旧制总分90。\n• 代码9367；截止时成绩在两年内，2/1前须到校。\n\n【文书与视频】\n• 动机信与项目说明各≤2页 A4，交代方向、方法、媒介与预期。\n• 项目说明涵盖主题、社会价值、研究问题、执行及呈现方式。\n\n【推荐信】KMD 公布的申请文件夹清单未列推荐信。\n\n【申请材料与流程】\n• 设计或同等创意本科180 ECTS、成绩、CV、原文及认证翻译；应届补春季课程表。\n• 先在 Søknadsweb 注册；第一封为回执，第二封 KMD 邮件给个人文件夹。\n• 所有文件传入该文件夹，切勿传到 Søknadsweb。",
+      "portfolio": [
+        "A3横版 PDF ≤250 MB"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "khio",
+      "name": "KHiO · Design",
+      "university": "奥斯陆艺术学院 · Oslo National Academy of Arts",
+      "program": "Master of Design",
+      "region": [
+        "挪威"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://khio.no/en/study-information/apply-for-admission",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-02-02T06:59+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "2027年2月1日 23:59（CET）前通过 Søknadsweb 提交。2月底发邀请，第10周线上面试，3月底出结果。录取或候补的应届生须在7月1日前补毕业证明。",
+      "details": "【作品集】\n• 5项目，单 PDF ≤20页、15 MB，含过程和个人贡献；动态作品附截图和有效链接。\n• Lastname_MADE-portfolio-2027.pdf\n\n【语言与考试】\n• 挪威语/英语授课，按校方要求提供语言证明。\n• 可全英语完成。\n• 按 GSU 及学历判断是否须考试；校级 IELTS Academic/Online ≥5，PTE Academic ≥51，官网列托福旧制 iBT ≥60。\n\n【文书与视频】\n• 动机信200–300词，解析一件作品、研究兴趣和选校理由。\n• 面试准备逐项说明项目贡献、申请原因与研究计划。\n\n【推荐信】0，校方明确不要求。\n\n【申请材料与流程】\n• 相关本科、护照或身份证、成绩、CV_MADE-2027.pdf；各文件≤15 MB。\n• 设计本科180学分或同等，含相关方向至少120学分；不足可证明同等实践经验。",
+      "portfolio": [
+        "5项",
+        "≤20页",
+        "≤15 MB"
+      ],
+      "language": [
+        "IELTS 5"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "aho",
+      "name": "AHO · Design",
+      "university": "奥斯陆建筑与设计学院 · The Oslo School of Architecture and Design",
+      "program": "候选 · Master of Design",
+      "region": [
+        "挪威"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.aho.no/english/studies/programmes/master-of-design/admission/index.html",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-02-01",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "2",
+          "date": "2027-02-05",
+          "title": "首轮另交材料"
+        }
+      ],
+      "notes": "2027年2月1日前注册，2月5日前交齐材料。3月1日 23:59 是调整志愿顺序的截止时间。2026年12月5日开放，2027年4月30日在 Søknadsweb 公布结果。",
+      "details": "【作品集】单 PDF ≤15 MB，首页CV，项目数量不限；网站只作补充，不能只交网址。\n\n【语言与考试】\n• 北欧以外国际申请者须证明英语水平。\n注意 · IELTS Academic/Online 6.5、单项≥6，不接受单项重考。\n注意 · TOEFL iBT 新制总分及各项≥4，旧制80、各项≥20；不收MyBest，ETS直送代码5000，有效期两年。\n\n【文书与视频】可能受邀视频面试；不提交清单以外材料。\n\n【推荐信】设计硕士清单未列推荐信，校方不评审非必需附件。\n\n【申请材料与流程】\n• 学历、成绩、CV及作品；英语或斯堪的纳维亚语 PDF，每份≤15 MB。\n• 本科180 ECTS，设计相关≥80 ECTS。\n• 学历与成绩列学校、学期、课程成绩和签章，非指定语言附认证翻译。\n• 可通过高级 CAD、实物模型与手绘展示工业设计能力；交互方向需展示数字界面或服务体验设计实践。",
+      "portfolio": [
+        "≤15 MB",
+        "首页CV"
+      ],
+      "language": [
+        "IELTS 6.5",
+        "留意单项"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "royal-dk",
+      "name": "丹麦皇家艺术学院 · Fine Arts",
+      "university": "丹麦皇家艺术学院 · 视觉艺术学院 · The Royal Danish Academy of Fine Arts,Schools of Visual Art",
+      "program": "候选 · MFA Visual Arts",
+      "region": [
+        "丹麦"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://kunstakademiet.dk/en/uddannelse/optagelse-moderside",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-02-23T19:00+08:00",
+          "title": "申请"
+        }
+      ],
+      "notes": "北京 02/23 19:00 截止\n2027年1月7日开放申请，2月3日截止受理学历资格豁免，2月23日 12:00（CET）前须完成缴费并提交申请。开放日为1月22日。",
+      "details": "【作品集】\n• 5–8件，每文件1件，最多10图+2视频。\n• JPG/PNG ≤3MB、≤1920×1080。\n• 视频 QuickTime MPEG4/H.264，1920×1080，≤100MB、2分钟另加5秒黑底白字片头，含姓名、作品名、有无声音、节选原片长度。\n• 无片头拒收。\n\n【语言与考试】英文授课，无需单独英语证书；面试通常用英语讨论创作。\n\n【文书与视频】\n• 英文 CV、动机信均用校方模板，各≤2400字符含空格、各1页A4 PDF。\n• 约15人获面试，约10分钟，不需另带作品。\n\n【推荐信】MFA 公开清单未列推荐信，非艺术本科豁免申请需另备学历材料。\n\n【申请费】DKK 750，不退。\n\n【申请材料与流程】\n• 艺术学院本科；不具备可在2/3前凭CV及学历申请豁免。\n• Studieoptag.dk 付款后必须点 Submit 并查收确认邮件，付款中也会准点关站。",
+      "portfolio": [
+        "5–8件",
+        "≤10图+2视频"
+      ],
+      "language": [
+        "免英语证书"
+      ],
+      "fees": [
+        "DKK 750"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "lacambre",
+      "name": "La Cambre · Typographie",
+      "university": "拉坎布尔国立高等视觉艺术学院 · ENSAV La Cambre",
+      "program": "Typographie",
+      "region": [
+        "比利时"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://www.lacambre.be/fr/admissions/inscription-master-2026",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-04-07",
+          "title": "预注册"
+        }
+      ],
+      "notes": "2027 年 3 月 1 日至 4 月 7 日预注册，5 月 7 日邮件通知初筛，5 月 10–19 日现场或视频面试，5 月 31 日邮件通知最终结果。",
+      "details": "【作品集】\n• A4 或 A5，附作品说明及创作背景。\n• 整份申请材料合并为一个 PDF，最大 10 MB。\n\n【语言与考试】要求良好法语能力，具体证明待核。\n\n【文书与视频】动机信、CV，初筛通过后参加评委面试。\n\n【推荐信】2027 硕士预注册材料清单未列推荐信。\n\n【申请费】€50，仅银行转账，预注册时上传付款证明 PDF。\n\n【申请材料与流程】\n• 本科 180 学分或符合 VAE 条件。\n• 近照、有效身份证件、高中毕业证明及成绩、出生证明、中学毕业后的完整学业与工作证明（含空档期）、缴费凭证。\n• 在法语区比利时高校就读过的须查无欠费证明。",
+      "portfolio": [
+        "A4 或 A5",
+        "整份 PDF ≤10 MB"
+      ],
+      "language": [
+        "法语良好",
+        "证明待核"
+      ],
+      "fees": [
+        "€50",
+        "银行转账"
+      ]
+    },
+    {
+      "spec": null,
+      "id": "kask-ma",
+      "name": "KASK · Graphic Design MA",
+      "university": "根特艺术学院 KASK · KASK & Conservatorium School of Arts Gent",
+      "program": "Graphic Design",
+      "region": [
+        "比利时"
+      ],
+      "degree": [
+        "硕士"
+      ],
+      "url": "https://schoolofartsgent.be/en/study/courses/graphic-design/enrolment-master-graphic-design/application-master-graphic-design",
+      "events": [
+        {
+          "id": "1",
+          "date": "2027-03-12T06:59+08:00",
+          "title": "第一轮申请"
+        },
+        {
+          "id": "3",
+          "date": "2027-06-18T05:59+08:00",
+          "title": "第二轮申请"
+        }
+      ],
+      "notes": "网申截止（按比利时当地时间折算）\n首轮 北京 2027/03/12 06:59（当地 3/11 23:59），4/19 面试\n二轮 北京 06/18 05:59（当地 6/17 23:59），8/30 面试\n非 EEA 校奖只接受首轮申请。面试后两个工作周内通知。3/3 咨询，4/18 开放日。",
+      "details": "【作品集】\n• 网申须提交作品集链接或 PDF。\n• 面试带实体作品，可结合便携数字作品，围绕创作过程、目标和研究计划简述，面试约 25 分钟。\n\n【语言与考试】\n• 英授硕士无硬性英语等级要求，建议 B2。\n• 评委可要求入学后修英语课。\n• 面试优先到场，路途较远可线上。\n\n【文书与视频】平面设计研究计划 750 词，说明动机、艺术实践、项目构想与参考、实施方法、论文主题及相关支撑。\n\n【推荐信】硕士申请页清单未列推荐信。\n\n【申请材料与流程】\n• 先在 webreg.hogent.be 注册，查收邮件后于截止前完成 KASK 表单。\n• 上传学历和成绩原件，非荷法英德语材料须提供宣誓翻译，优先英文。\n• 核实文凭认证要求。",
+      "portfolio": [
+        "PDF 或链接",
+        "面试带作品"
+      ],
+      "language": [
+        "建议英语 B2"
+      ],
+      "fees": [
+        "金额未核实"
+      ]
+    }
+  ]
+}

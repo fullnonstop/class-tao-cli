@@ -1,0 +1,29 @@
+{
+  "name": "@classtao/cli",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "bin": {
+    "tao": "dist/tao.cjs"
+  },
+  "files": [
+    "dist/tao.cjs",
+    "skill"
+  ],
+  "scripts": {
+    "build": "tsc && esbuild src/main.ts --bundle --platform=node --format=cjs --target=node22 --outfile=dist/tao.cjs && chmod +x dist/tao.cjs",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.25.12",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3"
+  }
+}
