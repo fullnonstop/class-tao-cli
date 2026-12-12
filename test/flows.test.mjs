@@ -152,7 +152,7 @@ test('简单进度记录：RISD 多阶段回执与普通项目单步确认', (t)
 test('轻量更新提醒：发现远端新版时返回提示，离线及并发只读不阻塞', async (t) => {
   const server = createServer((req, res) => {
     res.setHeader('content-type', 'application/json')
-    if (req.url === '/package.json') res.end(JSON.stringify({ version: '0.2.2' }))
+    if (req.url === '/package.json') res.end(JSON.stringify({ version: '0.2.3' }))
     else if (req.url === '/data/catalog.json') res.end(JSON.stringify({ revision: 9999999999 }))
     else {
       res.statusCode = 404
@@ -178,7 +178,7 @@ test('轻量更新提醒：发现远端新版时返回提示，离线及并发�
   assert.equal(c1.update.available, true)
   const doc = await runAsync('doctor')
   assert.equal(doc.update.available, true)
-  assert.equal(doc.update.remoteVersion, '0.2.2')
+  assert.equal(doc.update.remoteVersion, '0.2.3')
   assert.equal(doc.update.remoteRevision, 9999999999)
   assert.match(doc.update.hint, /git pull/)
 
