@@ -1,6 +1,6 @@
 import { existsSync } from 'node:fs'
 import { basename } from 'node:path'
-import { State, catalog, version, school, due } from './state'
+import { State, catalog, updatedAt, version, school, due } from './state'
 import { summary } from './work'
 import { rule } from './tasks'
 
@@ -11,6 +11,7 @@ export function context(s: State) {
     version,
     season: catalog.season,
     revision: catalog.revision,
+    updatedAt,
     totalProjects: catalog.schools.length,
   }
   if (!p) return { ...base, profile: null, projects: [] }

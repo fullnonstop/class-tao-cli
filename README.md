@@ -32,7 +32,7 @@ tao school compare risd-gd csm-gcd               # 对比多个项目
 tao school add risd-gd csm-gcd                   # 加入个人选校（remove 移出，import 导入包）
 tao school note risd-gd "已联系导师写推荐信"      # 给单校记或清空（传空串）简短备注
 tao profile list | use 称呼 | set 字段 值 | show [字段] | forget 字段
-tao task list | today | done 项目 事项编号 | reopen 项目 事项编号
+tao task list | today | done 项目 事项编号 | reopen 项目 事项编号 | ics [输出文件]
 tao material check csm-gcd 作品集.pdf            # 客观检查扩展名、体积、PDF 页数
 tao material add csm-gcd 作品集.pdf [--kind portfolio|cv|statement|transcript|language|other]
 tao material list [项目]                          # 查看已登记材料引用及路径状态

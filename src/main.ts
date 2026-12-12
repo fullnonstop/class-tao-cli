@@ -9,6 +9,7 @@ import {
   start,
   root,
   catalog,
+  updatedAt,
   profile,
   loadPack,
   pick,
@@ -28,7 +29,7 @@ const help = `Class TAO  ·  2027 Fall  ·  v${version}
   tao status | context | doctor
   tao school list [关键词] [--mine] | get 项目 | compare 项目... | add 项目... | remove 项目... | import 选校包 | note 项目 [备注]
   tao profile list | use 称呼 | set 字段 值 | show [字段] | forget 字段
-  tao task list | today | done 项目 事项编号 | reopen 项目 事项编号
+  tao task list | today | done 项目 事项编号 | reopen 项目 事项编号 | ics [输出文件]
   tao material list [项目] | check 项目 文件 [--kind 类型] | add 项目 文件 [--kind 类型] | remove 项目 [文件] [--kind 类型]
   tao apply start 项目 | resume 项目 | uncertain 项目 | confirm 项目 [阶段] [--file 回执]
   选项：--json 输出结构化结果，--profile 称呼 临时指定本地档案，--version 查看版本。`
@@ -240,6 +241,7 @@ async function execute(argv: string[]) {
         version,
         season: catalog.season,
         revision: catalog.revision,
+        updatedAt,
         projects: catalog.schools.length,
         home: root,
         profile: s.current || null,
@@ -247,7 +249,7 @@ async function execute(argv: string[]) {
       }
       out = answer(
         info,
-        `Class TAO v${version} · ${catalog.season} · ${info.projects} 个项目 (rev ${info.revision})`,
+        `Class TAO v${version} · ${catalog.season} · ${info.projects} 个项目 (更新于 ${updatedAt})`,
         `本地目录 ${root} · 当前档案 ${info.profile || '未初始化'}`,
         update ? update.hint : '当前已是最新版本',
       )
@@ -262,6 +264,7 @@ async function execute(argv: string[]) {
         ok: true,
         schema_version: 1,
         revision: catalog.revision,
+        updatedAt,
         ...(update ? { update } : {}),
         data: out.data,
       },

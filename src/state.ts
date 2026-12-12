@@ -7,6 +7,10 @@ import pkg from '../package.json'
 
 export const version = pkg.version
 export const catalog = catalogData
+export const updatedAt = (() => {
+  const s = String(catalog.revision)
+  return s.length >= 8 ? `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}` : s
+})()
 export const root = resolve(process.env.TAO_HOME || join(homedir(), '.class-tao'))
 
 export type School = (typeof catalog.schools)[number]

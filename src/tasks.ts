@@ -1,4 +1,5 @@
-import { existsSync } from 'node:fs'
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs'
+import { dirname, join, resolve } from 'node:path'
 import { Profile, School, catalog, ensure, school, pending, display } from './state'
 import rules from '../data/rules.json'
 
@@ -24,8 +25,74 @@ export function missing(p: Profile, r: School) {
     .map(([, label]) => label)
 }
 
+function icsEscape(s: string) {
+  return s.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n')
+}
+
+function icsUtc(ms: number) {
+  return new Date(ms).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z')
+}
+
+export function exportIcs(p: Profile, outPath?: string) {
+  const items = catalog.schools
+    .filter((r) => p.programs[r.id])
+    .flatMap((r) =>
+      pending(r, p).map((e) => ({
+        ...e,
+        name: r.name,
+        url: r.url,
+        notes: r.notes,
+      })),
+    )
+    .sort((a, b) => a.date.localeCompare(b.date))
+  ensure(items.length > 0, '没有可导出的未完成截止日期')
+  const stamp = icsUtc(Date.now())
+  const lines = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//Class TAO//2027 Fall//ZH',
+    'CALSCALE:GREGORIAN',
+    'X-WR-CALNAME:Class TAO 2027 Fall 截止日历',
+  ]
+  for (const item of items) {
+    lines.push('BEGIN:VEVENT')
+    lines.push(`UID:${catalog.season}-${item.project}-${item.id}@classtao`)
+    lines.push(`DTSTAMP:${stamp}`)
+    if (item.date.length === 10) {
+      const d = item.date.replace(/-/g, '')
+      const next = new Date(Date.parse(item.date + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10).replace(/-/g, '')
+      lines.push(`DTSTART;VALUE=DATE:${d}`)
+      lines.push(`DTEND;VALUE=DATE:${next}`)
+    } else {
+      const endMs = Date.parse(item.date)
+      const startMs = endMs - 30 * 60 * 1000
+      lines.push(`DTSTART:${icsUtc(startMs)}`)
+      lines.push(`DTEND:${icsUtc(endMs)}`)
+    }
+    lines.push(`SUMMARY:${icsEscape(`${item.name} · ${item.task}`)}`)
+    lines.push(`DESCRIPTION:${icsEscape(`${display(item.date)}\n官方入口：${item.url}\n${item.notes}`)}`)
+    lines.push(`URL:${item.url}`)
+    for (const [trigger, label] of [
+      ['-P7D', '提前7天提醒'],
+      ['-P2D', '提前2天提醒'],
+    ]) {
+      lines.push('BEGIN:VALARM', 'ACTION:DISPLAY', `TRIGGER:${trigger}`, `DESCRIPTION:${label}`, 'END:VALARM')
+    }
+    lines.push('END:VEVENT')
+  }
+  lines.push('END:VCALENDAR')
+  const dest = resolve(outPath || join(p.folder, 'ClassTAO-2027-Fall-截止日历.ics'))
+  mkdirSync(dirname(dest), { recursive: true })
+  writeFileSync(dest, lines.join('\r\n') + '\r\n', 'utf8')
+  return {
+    data: { file: dest, count: items.length },
+    lines: [`已导出 ${items.length} 个截止节点到 ${dest}`, '双击即可导入 Apple 日历 / Google Calendar / 飞书日历'],
+  }
+}
+
 export function tasks(p: Profile, mode: string, id: string, event: string) {
-  ensure(['today', 'list', 'done', 'reopen'].includes(mode), '可用 task list、today、done、reopen')
+  if (mode === 'ics') return exportIcs(p, id)
+  ensure(['today', 'list', 'done', 'reopen', 'ics'].includes(mode), '可用 task list、today、done、reopen、ics')
   p.completed ??= {}
   if (mode === 'done' || mode === 'reopen') {
     const r = school(id)
