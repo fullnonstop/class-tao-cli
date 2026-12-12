@@ -4,6 +4,7 @@
 学生本地工作区默认在 `~/Documents/ClassTAO/<称呼>/`，建议按复用范围管理（尊重原件位置，未经同意不擅自移动或改写）：
 - **跨校通用材料（放 `个人资料/`，登记在 `all`）**：成绩单、在读/毕业证明、英文 CV、雅思/托福成绩单。用 `tao material add all <文件> --kind cv|transcript|language` 登记，后续所有项目共享。
 - **单校定制材料（放 `申请/<项目>/` 或 `作品集/`，登记在 `<项目>`）**：按学校规格裁剪的作品集 PDF、单校文书、提交回执。用 `tao material check <项目> <文件>` 做客观检查，通过后 `material add` 登记；旧版本失效时用 `material remove` 清理。
+- **主动帮改合规副本（绝不覆盖原件）**：若 `material check` 发现超体积、格式不对（如多张图片/PPT 需合单份 PDF）、文件名不符学校要求（如 `Portfolio-surname-firstname.pdf`）或学生指定要删减/调整某几页，主动提议并用本机工具（如 Node `pdf-lib` / Python / `sips` 等）**另存一份新的合规副本**，复跑 `tao material check` 确认通过后再登记。
 - **读取边界**：`material check` 仅查物理规格；如需阅读作品集或文书正文内容，先向学生说明用途并获同意。`pages: null` 时明确提醒学生人工核对页数。
 
 ## 2. 跨会话记忆与存档（纯 Markdown，方便人机共用）
